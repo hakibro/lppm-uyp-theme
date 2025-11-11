@@ -1,0 +1,1973 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<html b:css='false' b:defaultwidgetversion='2' b:layoutsVersion='3' b:responsive='true' expr:dir='data:blog.languageDirection' expr:lang='data:blog.locale' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+
+    <head>
+     
+
+        <meta content='width=device-width, initial-scale=1' name='viewport'/>
+        <title>
+            <data:view.title.escaped/>
+        </title>
+
+      <link expr:href='data:blog.blogspotFaviconUrl' rel='icon' type='image/x-icon'/>
+        <b:include data='blog' name='all-head-content'/>
+
+
+<script src='https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4'/>
+
+        <b:skin><![CDATA[
+body {background: rgb(250,250,250); top: 0 !important;}
+#single-post img {width: 100%;display:block;border-radius: 1rem; margin-bottom: 1em;}
+#single-post p { margin-bottom: 1em; }
+#single-post blockquote {padding: 1em;margin-bottom: 1em; background: #efefef; border-left: 4px solid #555555}
+.post-snippet img, .post-snippet iframe, .post-snippet embed {display: none;}
+.overlay-biru {background: #13144a;background: linear-gradient(0deg,rgba(19, 20, 74, 0.8) 0%, rgba(19, 20, 74, 0) 50%, rgba(19, 20, 74, 0.8) 100%);}
+.skiptranslate > iframe {display:none;}
+#google_translate_element .goog-te-gadget-simple {display:flex;padding:4px;border:none;align-items:center;}
+#google_translate_element .goog-te-gadget-simple span a {display:flex;}
+            ]]></b:skin>
+      <script>
+      function googleTranslateElementInit(){
+        new google.translate.TranslateElement({
+          pageLanguage: &quot;en&quot;,
+        includedLanguages: &#39;en,id&#39;,
+          layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+        },
+        &quot;google_translate_element&quot;)
+      }
+        
+
+
+
+      </script>
+<script src='//translate.google.com/translate_a/element.js?cb=googleTranslateElementInit' type='text/javascript'/>
+    </head>
+
+    <body>
+        <!-- define svg -->
+        <svg class='hidden' xmlns='http://www.w3.org/2000/svg'>
+            <defs>
+                <symbol class='feather feather-chevron-down' fill='none' height='16' id='chevron-down-white-16' stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='16'>
+                    <polyline points='6 9 12 15 18 9'/>
+                </symbol>
+            </defs>
+        </svg>
+        <!-- end define svg -->
+
+        <header class='relative w-full'>
+          <b:if cond='data:view.isHomepage'>
+            <!-- Slideshow -->
+            <div class='absolute -z-0 w-full h-screen min-h-[75vh] md:min-h-[85vh] overflow-hidden' id='slider'>
+                <div class='slider-slide absolute inset-0 transition-opacity duration-1000 opacity-100'>
+                    <img alt='Slide 1' class='w-full h-full object-cover' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjvGpxlRuC_51oj1xM1RzLTaBfHU5eBjR-ZI5ghyphenhyphen0agegCyxu1Z8y-tDLUmTEnoLwHwKwCf13-8oWeAL31feuKGuAQsU2s2hyphenhyphenh9rkJP9JadC2q4-65KBdNmxKbbdDihiANxA1t9u_5e8Z0lmjzVZLPb7aHXhyphenhyphenK5dDsSU2_roskeRfTQ2BPGIWVEfn7TfxRh/s1920/slide1.JPG'/>
+                </div>
+                <div class='slider-slide absolute inset-0 transition-opacity duration-1000 opacity-0'>
+                    <img alt='Slide 2' class='w-full h-full object-cover' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiAg2kYGuxNW_PGPoTM4fDJqaZR9cc6xa61IiTHqwM2u1CEL_H_Bc-H4ne3IjnKRl8_29DNkf_GY_h1JzcliTXR2UqWuUTc8wxkszYy68GY0T1ytNV1223Ku_XfQWyHIEXB7W-nUEo44FMfg-81xV4zH-yNs4n-c-JfeaxcHcA-IUIOtEN7Mht58nfNGHoc/s1600/slide3.jpeg'/>
+                </div>
+                <div class='slider-slide absolute inset-0 transition-opacity duration-1000 opacity-0'>
+                    <img alt='Slide 3' class='w-full h-full object-cover' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi7j4_GR6RKGSCzewsYGwAycrzrxzjZfkoFfwwJdHBdFeLSfqjE2VrInzfkkaf5OvZuH1Bp-WwnWHNKQ5gn5-r3Bh66MwAojfOEunM4tDgc2TMhjqumc35elItQeau_6LqnRbc9maBDpSJqpDGT_i5jF2Ed63FVCPR2tZq5WMCESeUyoi6fUeyWRiZpil9G/s594/slide2.jpeg'/>
+                </div>
+
+                <div class='absolute w-full h-full inset-0 overlay-biru'/>
+            </div>
+            <!-- Slide Controller -->
+            <div>
+                <button class='absolute top-1/2 left-4 transform -translate-y-1/2 z-10 bg-black/50 text-white p-2 rounded-full hover:bg-black/80' onclick='prevSlide()'>
+                    <svg class='feather feather-chevron-left' fill='none' height='24' stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'>
+                        <polyline points='15 18 9 12 15 6'/>
+                    </svg>
+                </button>
+                <button class='absolute top-1/2 right-4 transform -translate-y-1/2 z-10 bg-black/50 text-white p-2 rounded-full hover:bg-black/80' onclick='nextSlide()'>
+                    <svg class='feather feather-chevron-right' fill='none' height='24' stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'>
+                        <polyline points='9 18 15 12 9 6'/>
+                    </svg>
+                </button>
+                <div class='absolute bottom-4 left-1/2 transform -translate-x-1/2 flex gap-2 z-10'>
+                    <span class='w-3 h-3 bg-white rounded-full opacity-50 hover:opacity-100 cursor-pointer' onclick='goToSlide(0)'/>
+                    <span class='w-3 h-3 bg-white rounded-full opacity-50 hover:opacity-100 cursor-pointer' onclick='goToSlide(1)'/>
+                    <span class='w-3 h-3 bg-white rounded-full opacity-50 hover:opacity-100 cursor-pointer' onclick='goToSlide(2)'/>
+                </div>
+            </div>
+          </b:if>
+          <b:if cond='!data:view.isHomepage'>
+            <div class='absolute w-full h-full inset-0 bg-blue-900'/>
+            </b:if>
+            <!-- top bar menu hero -->
+            <div class='relative mx-auto md:max-w-3xl xl:max-w-6xl flex flex-col items-center'>
+                <!-- Top Bar -->
+                <div class='hidden lg:flex md:w-full mx-auto px-4 py-3 flex-col md:flex-row justify-between items-center text-white text-sm z-20'>
+                    <div class='opacity-70 flex flex-wrap justify-center md:justify-start items-center gap-6'>
+                        <a class='flex items-center gap-2 text-xs' href='https://wa.me/+6285755038131'>
+                            <svg class='feather feather-phone' fill='none' height='16' stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='16' xmlns='http://www.w3.org/2000/svg'>
+                                <path d='M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z'/>
+                            </svg>
+                            <span>+62 857-5503-8131</span>
+                        </a>
+                        <a class='flex items-center gap-2 text-xs' href='mailto:lppm@yudharta.ac.id'>
+                            <svg class='feather feather-mail' fill='none' height='16' id='mail' stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='16'>
+                                <path d='M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z'/>
+                                <polyline points='22,6 12,13 2,6'/>
+                            </svg>
+                            <span>lppm@yudharta.ac.id</span>
+                        </a>
+                    </div>
+                    <div class='rounded-full px-4 bg-white scale-85'>
+                        <div id='google_translate_element'/>
+                    </div>
+                </div>
+                <!-- menu -->
+                <nav class='relative w-full p-4 flex md:flex-col justify-between items-center'>
+                    <!-- Logo Area -->
+                    <a class='flex self-center bg-white rounded-full px-6 py-2 justify-center items-center gap-4 mb-4' href='/'>
+                        <img alt='UYP' class='w-6 md:w-8 xl:w-10 h-auto' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEh5G5lXCrJivO8MUAA2bQ7mAg8WepCy3qAXwL1Re1WNZCrjygtCj6WUkIKRdY0e60a70fxgmPQarWQRZnLs__jxCbMNE3KTN_rE9dJSmB0WKWRxhsSf3GJsAK3u10MLAXyYGOHsftAizaz1riRqz-vmH6B8rw8kAqwlvriBAqTbrrz-b86xOel3j_GIDaAw/s512/logo-uyp.png'/>
+                        <img alt='LPPM Logo' class='w-16 md:w-20 xl:w-28 h-auto' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgR_MrJs_IlYOOFKqxEEzXgWXms6Y05kUhekYIqJ8h9IvkLnI70d98zRf9sFRTbz1bsBXzqywT4E4uerNyN1V2eA12OEHrFZqP7xGjh5-GxS9rsoaK4lW5_6gFz4wI8-EzgIXSsYTdPpsW9o7zGzhj84klesGGxfMigPiagQLbzESJqUOyt95JJ9D3JgAJb/s300/lppm_uyp_light-weblogo.png'/>
+                    </a>
+                    <!-- Menu Area -->
+                    <div class='flex'>
+                        <!-- Mobile toggle button -->
+                        <div class='md:hidden flex justify-end mb-4'>
+                            <button class='text-white focus:outline-none' onclick='toggleMenu(this)'>
+                                <svg class='w-6 h-6' fill='none' id='menu-icon' stroke='currentColor' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'>
+                                    <path d='M4 6h16M4 12h16M4 18h16' id='menu-icon-path' stroke-linecap='round' stroke-linejoin='round' stroke-width='2'/>
+                                </svg>
+                            </button>
+                        </div>
+
+                        <!-- Navigation Menu -->
+                        <ul class='md:flex hidden flex-col md:flex-row md:flex-wrap md:justify-center md:items-center bg-blue-900 md:bg-transparent text-white font-sans font-semibold text-sm mt-4 md:mt-0 fixed md:static top-0 left-0 w-full h-full md:h-auto p-6 md:p-0 max-md:overflow-auto z-50' id='main-menu'>
+                            <!-- Mobile Close Button -->
+                            <li class='md:hidden w-full flex justify-end mb-4'>
+                                <button class='text-white focus:outline-none' onclick='toggleMenu(this)'>
+                                    <svg class='w-6 h-6' fill='none' id='menu-icon' stroke='currentColor' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'>
+                                        <path d='M6 18L18 6M6 6l12 12' id='menu-icon-path' stroke-linecap='round' stroke-linejoin='round' stroke-width='2'/>
+                                    </svg>
+                                </button>
+                            </li>
+                            <!-- Menu items -->
+                            <!-- services -->
+                            <li class='relative w-full md:w-auto'>
+                                <div class='w-full md:w-auto flex items-center justify-between gap-2 text-white hover:text-yellow-300 px-4 py-2 whitespace-nowrap cursor-pointer' onclick='toggleSubMenu(this)' onmouseout='hideSubmenu(this)' onmouseover='showSubmenu(this)'>
+                  Services
+                                    <svg class='w-[16px] h-[16px]'>
+                                        <use href='#chevron-down-white-16'/>
+                                    </svg>
+                                </div>
+                                <ul class='submenu hidden md:absolute left-1/2 top-full w-max md:-translate-x-1/2 bg-white text-blue-900 rounded-xl py-4 shadow-md' onmouseout='hideSubmenu(this.parentElement.querySelector(&apos;div&apos;))' onmouseover='showSubmenu(this.parentElement.querySelector(&apos;div&apos;))'>
+                                    <li>
+                                        <a class='block px-4 py-2 whitespace-nowrap hover:text-yellow-600' href='#'>SIMPEL</a>
+                                    </li>
+                                    <li>
+                                        <a class='block px-4 py-2 whitespace-nowrap hover:text-yellow-600' href='#'>Assignment Letter</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <!-- Program Activities  -->
+                            <li class='relative w-full md:w-auto'>
+                                <div class='w-full md:w-auto flex items-center justify-between gap-2 text-white hover:text-yellow-300 px-4 py-2 whitespace-nowrap cursor-pointer' onclick='toggleSubMenu(this)' onmouseout='hideSubmenu(this)' onmouseover='showSubmenu(this)'>
+                  Program Activities
+                                    <svg class='w-[16px] h-[16px]'>
+                                        <use href='#chevron-down-white-16'/>
+                                    </svg>
+                                </div>
+                                <ul class='submenu hidden md:absolute left-1/2 top-full w-max md:-translate-x-1/2 bg-white text-blue-900 rounded-xl py-4 shadow-md' onmouseout='hideSubmenu(this.parentElement.querySelector(&apos;div&apos;))' onmouseover='showSubmenu(this.parentElement.querySelector(&apos;div&apos;))'>
+                                    <li>
+                                        <a class='block px-4 py-2 whitespace-nowrap hover:text-yellow-600' href='#'>Research</a>
+                                    </li>
+                                    <li>
+                                        <a class='block px-4 py-2 whitespace-nowrap hover:text-yellow-600' href='#'>Community Service</a>
+                                    </li>
+                                    <li>
+                                        <a class='block px-4 py-2 whitespace-nowrap hover:text-yellow-600' href='#'>Kuliah Kerja Nyata</a>
+                                    </li>
+                                    <li>
+                                        <a class='block px-4 py-2 whitespace-nowrap hover:text-yellow-600' href='#'>Support Programs</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <!-- Facilities  -->
+                            <li class='relative w-full md:w-auto'>
+                                <div class='w-full md:w-auto flex items-center justify-between gap-2 text-white hover:text-yellow-300 px-4 py-2 whitespace-nowrap cursor-pointer' onclick='toggleSubMenu(this)' onmouseout='hideSubmenu(this)' onmouseover='showSubmenu(this)'>
+                  Facilities
+                                    <svg class='w-[16px] h-[16px]'>
+                                        <use href='#chevron-down-white-16'/>
+                                    </svg>
+                                </div>
+                                <ul class='submenu hidden md:absolute left-1/2 top-full w-max md:-translate-x-1/2 bg-white text-blue-900 rounded-xl py-4 shadow-md' onmouseout='hideSubmenu(this.parentElement.querySelector(&apos;div&apos;))' onmouseover='showSubmenu(this.parentElement.querySelector(&apos;div&apos;))'>
+                                    <li>
+                                        <a class='block px-4 py-2 whitespace-nowrap hover:text-yellow-600' href='#'>Laboratory</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <!-- LPPM Center  -->
+                            <li class='relative w-full md:w-auto'>
+                                <div class='w-full md:w-auto flex items-center justify-between gap-2 text-white hover:text-yellow-300 px-4 py-2 whitespace-nowrap cursor-pointer' onclick='toggleSubMenu(this)' onmouseout='hideSubmenu(this)' onmouseover='showSubmenu(this)'>
+                  LPPM Center
+                                    <svg class='w-[16px] h-[16px]'>
+                                        <use href='#chevron-down-white-16'/>
+                                    </svg>
+                                </div>
+                                <ul class='submenu hidden md:absolute left-1/2 top-full w-max md:-translate-x-1/2 bg-white text-blue-900 rounded-xl py-4 shadow-md' onmouseout='hideSubmenu(this.parentElement.querySelector(&apos;div&apos;))' onmouseover='showSubmenu(this.parentElement.querySelector(&apos;div&apos;))'>
+                                    <li>
+                                        <a class='block px-4 py-2 whitespace-nowrap hover:text-yellow-600' href='#'>Study Centers</a>
+                                    </li>
+                                    <li>
+                                        <a class='block px-4 py-2 whitespace-nowrap hover:text-yellow-600' href='#'>Scientific Publication Centers</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <!-- Policies  -->
+                            <li class='relative w-full md:w-auto'>
+                                <div class='w-full md:w-auto flex items-center justify-between gap-2 text-white hover:text-yellow-300 px-4 py-2 whitespace-nowrap cursor-pointer' onclick='toggleSubMenu(this)' onmouseout='hideSubmenu(this)' onmouseover='showSubmenu(this)'>
+                                Policies
+                                    <svg class='w-[16px] h-[16px]'>
+                                        <use href='#chevron-down-white-16'/>
+                                    </svg>
+                                </div>
+                                <ul class='submenu hidden md:absolute left-1/2 top-full w-max md:-translate-x-1/2 bg-white text-blue-900 rounded-xl py-4 shadow-md' onmouseout='hideSubmenu(this.parentElement.querySelector(&apos;div&apos;))' onmouseover='showSubmenu(this.parentElement.querySelector(&apos;div&apos;))'>
+                                    <li>
+                                        <a class='block px-4 py-2 whitespace-nowrap hover:text-yellow-600' href='#'>Master Plan for Research and Community Service</a>
+                                    </li>
+                                    <li>
+                                        <a class='block px-4 py-2 whitespace-nowrap hover:text-yellow-600' href='#'>Research and Community Service Activity Guidelines</a>
+                                    </li>
+                                    <li>
+                                        <a class='block px-4 py-2 whitespace-nowrap hover:text-yellow-600' href='#'>Procedures and Regulations</a>
+                                    </li>
+                                    <li>
+                                        <a class='block px-4 py-2 whitespace-nowrap hover:text-yellow-600' href='#'>Quality Policy</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <!-- About Us  -->
+                            <li class='relative w-full md:w-auto'>
+                                <div class='w-full md:w-auto flex items-center justify-between gap-2 text-white hover:text-yellow-300 px-4 py-2 whitespace-nowrap cursor-pointer' onclick='toggleSubMenu(this)' onmouseout='hideSubmenu(this)' onmouseover='showSubmenu(this)'>
+                  About Us
+                                    <svg class='w-[16px] h-[16px]'>
+                                        <use href='#chevron-down-white-16'/>
+                                    </svg>
+                                </div>
+                                <ul class='submenu hidden md:absolute left-1/2 top-full w-max md:-translate-x-1/2 bg-white text-blue-900 rounded-xl py-4 shadow-md' onmouseout='hideSubmenu(this.parentElement.querySelector(&apos;div&apos;))' onmouseover='showSubmenu(this.parentElement.querySelector(&apos;div&apos;))'>
+                                    <li>
+                                        <a class='block px-4 py-2 whitespace-nowrap hover:text-yellow-600' href='#'>Director&#8217;s Welcome</a>
+                                    </li>
+                                    <li>
+                                        <a class='block px-4 py-2 whitespace-nowrap hover:text-yellow-600' href='#'>Organizational Structure</a>
+                                    </li>
+                                    <li>
+                                        <a class='block px-4 py-2 whitespace-nowrap hover:text-yellow-600' href='#'>Vision and Mission</a>
+                                    </li>
+                                    <li>
+                                        <a class='block px-4 py-2 whitespace-nowrap hover:text-yellow-600' href='#'>Contact Us</a>
+                                    </li>
+                                </ul>
+                            </li>
+                            <li class='relative w-full md:w-auto'>
+                                <a class='w-full md:w-auto flex items-center justify-between gap-2 text-white hover:text-yellow-300 px-4 py-2 whitespace-nowrap cursor-pointer' href='#' onclick='toggleSubMenu(this)' onmouseout='hideSubmenu(this)' onmouseover='showSubmenu(this)'>
+                  Lecturer Profile</a>
+                            </li>
+                            <li class='relative w-full md:w-auto'>
+                                <a class='w-full md:w-auto flex items-center justify-between gap-2 text-white hover:text-yellow-300 px-4 py-2 whitespace-nowrap cursor-pointer' href='#' onclick='toggleSubMenu(this)' onmouseout='hideSubmenu(this)' onmouseover='showSubmenu(this)'>
+                  Online Letter</a>
+                            </li>
+                        </ul>
+                        <!-- search -->
+                      
+                        <button class='mb-4 md:mb-0 ml-4 cursor-pointer' onclick='openSearchModal()'>
+                            <svg fill='none' height='24' stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'>
+                                <circle cx='11' cy='11' r='8'/>
+                                <line x1='21' x2='16.65' y1='21' y2='16.65'/>
+                            </svg>
+                        </button>
+                     
+                    </div>
+                    <!-- Modal Search -->
+                    <div class='hidden fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 cursor-pointer' id='searchModal'>
+                      <div class='bg-white rounded-lg w-11/12 max-w-md p-6 relative shadow-2xl'>
+                          <!-- Tombol Close -->
+                          <button class='focus:outline-none absolute top-2 right-2 text-gray-500 hover:text-red-500 text-xl cursor-pointer' onclick='closeSearchModal()'>
+                              <svg class='w-6 h-6' fill='none' id='menu-icon' stroke='currentColor' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'>
+                                  <path d='M6 18L18 6M6 6l12 12' id='menu-icon-path' stroke-linecap='round' stroke-linejoin='round' stroke-width='2'/>
+                              </svg>
+                          </button>
+
+                          <!-- Judul -->
+                          <h2 class='text-2xl font-semibold text-gray-800 mb-6 text-center'>Search</h2>
+
+                          <!-- Input Pencarian dengan Icon -->
+                          <form action='/search' class='flex items-center' method='GET'>
+                              <div class='relative w-full'>
+                                  <input class='w-full pl-12 pr-6 py-3 border border-gray-300 rounded-lg text-gray-700 focus:outline-none focus:ring-2 focus:ring-blue-600 focus:border-blue-600 placeholder-gray-400 transition-all duration-300 ease-in-out' name='q' placeholder='Type to search...' type='search'/>
+                                  <svg class='absolute left-3 top-1/2 transform -translate-y-1/2 text-gray-500' fill='none' height='24' stroke='gray' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='24' xmlns='http://www.w3.org/2000/svg'>
+                                <circle cx='11' cy='11' r='8'/>
+                                <line x1='21' x2='16.65' y1='21' y2='16.65'/>
+                            </svg>
+                              </div>
+                          </form>
+                      </div>
+                  </div>
+
+
+                </nav>
+                <!-- Hero Text - hide this on single -->
+              <b:if cond='data:view.isHomepage'>
+                <div class='mx-auto flex flex-col items-center justify-center md:justify-end h-[calc(100vh-200px)] text-white text-center px-8 md:px-16 pb-24'>
+                    <h1 class='text-2xl sm:text-4xl font-medium leading-tight mb-4'>
+            Enhancing Innovation, Creating Positive Impact
+                    </h1>
+                    <p class='text-sm sm:text-base lg:text-md xl:px-24 font-medium text-gray-200'>
+            LPPM is committed to supporting innovative research and community
+            service to create tangible solutions for social and economic
+            development.
+                    </p>
+                </div>
+                </b:if>
+            </div>
+
+        </header>
+<b:if cond='data:view.isHomepage'>
+    <!-- information - hide this on single  -->
+
+    <section class='w-full bg-blue-950 py-32 px-4 mt-24 md:mt-0'>
+            <div class='max-w-6xl mx-auto flex flex-col items-center gap-12'>
+                <!-- Heading -->
+                <div class='flex flex-col md:flex-row items-center text-center gap-6 md:gap-24 mb-8'>
+                    <svg class='hidden md:block' fill='none' height='24' id='corner-left-down' stroke='white' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' width='24'>
+                        <polyline points='14 15 9 20 4 15'/>
+                        <path d='M20 4h-7a4 4 0 0 0-4 4v12'/>
+                    </svg>
+                    <h2 class='text-indigo-50 text-4xl font-semibold'>Information</h2>
+                    <p class='text-violet-300 text-base max-w-sm text-center md:text-left'>
+            Explore various programs and initiatives that support research and
+            community service.
+                    </p>
+                </div>
+
+                <!-- Grid Information List -->
+                <div class='w-full flex flex-col md:flex-row md:justify-around items-center flex-wrap gap-8'>
+                    <a class='text-yellow-400 hover:text-white text-2xl font-semibold italic leading-5 hover:translate-x-2 transition-all cursor-pointer' href='#'>
+            Kuliah<br/>
+Kerja<br/>
+Nyata
+                </a>
+                <a class='text-yellow-400 hover:text-white text-2xl font-semibold italic leading-5 hover:translate-x-2 transition-all cursor-pointer' href='#'>
+            Conference
+                </a>
+                <a class='text-yellow-400 hover:text-white text-2xl font-semibold italic leading-5 hover:translate-x-2 transition-all cursor-pointer' href='#'>
+            LLDIKTI &amp;<br/>
+KEMDIKTISAINTEK
+                </a>
+                <a class='text-yellow-400 hover:text-white text-2xl font-semibold italic leading-5 hover:translate-x-2 transition-all cursor-pointer' href='/p/publikasi-hki.html'>
+            Publikasi <br/>
+&amp; HKI
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upcoming and News - hide this on single -->
+    <section class='max-w-6xl mx-auto py-20 px-4'>
+        <div class='gap-4 grid grid-cols-1 lg:grid-cols-3'>
+            <!-- Upcoming Events (4 dari 12 kolom) -->
+            <div class='flex flex-col items-start gap-4 p-8 bg-blue-800 rounded-2xl lg:mr-8 lg:-mt-8'>
+                <h3 class='text-white text-lg text-center max-lg:my-12 max-lg:text-2xl lg:text-left font-bold uppercase tracking-wide mb-4'>
+            Upcoming Events
+                </h3>
+                <!-- list upcoming events -->
+                <div class='flex max-sm:flex-col max-lg:flex-row max-lg:flex-wrap lg:flex-col gap-4' id='eventList'>
+                    
+                    
+                </div>
+              <div class='w-full px-4 py-2 mt-4 text-white hover:text-yellow-300 hover:underline underline-offset-4 hover:translate-x-2 transition-all'><a href='/search/label/Event'>More Upcoming Events...</a></div>
+            </div>
+
+            <!-- News & Updates (8 dari 12 kolom) -->
+            <div class='col-span-2'>
+                <h3 class='text-blue-950 text-lg text-center max-lg:my-12 max-lg:text-2xl lg:text-left font-bold uppercase tracking-wide mb-4'>
+            News &amp; Updates
+                </h3>
+
+                <!-- Grid 2 kolom: Utama + List -->
+                <div class='grid grid-cols-1 md:grid-cols-2 gap-8'>
+                    <!-- Kolom 1: Berita Utama -->
+                    <div id='featuredNews'>
+                        
+                    </div>
+
+                    <!-- Kolom 2: Daftar Berita Singkat -->
+                  <div class='flex flex-col gap-4'>
+                    <div class='flex flex-col gap-4 lg:pl-6' id='latestNews'>
+                        
+                      
+                    </div>
+                    <a class='w-full mt-2 ml-6 px-4 py-2 text-gray-800 hover:text-blue-600 hover:underline underline-offset-4 hover:translate-x-2 transition-all' expr:href='data:blog.homepageUrl + &quot;search&quot;' href='#'>
+  More News &amp; Updates...
+</a>
+                  </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- youtube video - hide this on single -->
+    <section class='w-full py-20 px-4 bg-blue-600'>
+        <div class='max-w-6xl mx-auto flex flex-col items-center gap-12'>
+            <!-- Title & Description -->
+            <div class='text-center max-w-2xl flex flex-col items-center gap-4'>
+                <h3 class='text-white text-lg font-bold uppercase tracking-wide'>
+            Witness Our Innovation and Service
+                </h3>
+                <p class='text-white text-base'>
+            Explore engaging videos about LPPM activities, ranging from
+            conferences, innovative research, community service, to various
+            events we organize on the LPPM YouTube channel.
+                </p>
+            </div>
+
+            <!-- Video Grid -->
+            <div class='w-full grid grid-cols-1 lg:grid-cols-12 gap-6'>
+                <!-- Main Video (8 kolom) -->
+                <div class='col-span-12 lg:col-span-8'>
+                    <div class='relative w-full pb-[56.25%] rounded-2xl overflow-hidden shadow-md'>
+                        <iframe allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture' class='absolute top-0 left-0 w-full h-full' frameborder='0' src='https://www.youtube.com/embed/n8GncMThmEA?si=EAGe7nivf9iCYle3' title='Main Video'/>
+                    </div>
+                </div>
+
+                <!-- Thumbnail Videos (4 kolom) -->
+                <div class='col-span-12 lg:col-span-4 flex flex-col gap-4'>
+                    <div class='relative w-full pb-[56.25%] rounded-xl overflow-hidden shadow-sm'>
+                        <iframe allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture' class='absolute top-0 left-0 w-full h-full' frameborder='0' src='https://www.youtube.com/embed/8pLlJ-ewLtE?si=20oo5wdxDF-YCLOs' title='Video Thumbnail 1'/>
+                    </div>
+                    <div class='relative w-full pb-[56.25%] rounded-xl overflow-hidden shadow-sm'>
+                        <iframe allow='accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture' class='absolute top-0 left-0 w-full h-full' frameborder='0' src='https://www.youtube.com/embed/BdtGOEY5dOc?si=of5GT-XiDw6GMkvv' title='Video Thumbnail 2'/>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</b:if>
+
+      <!-- Error page -->
+      <b:if cond='data:view.isError'>
+          <div class='flex flex-col sm:flex-row items-center justify-center  my-32 px-4 text-left gap-24'>
+      <!-- SVG Illustration -->
+      <div class=''>
+        <svg data-name='Layer 1' id='Layer_1' viewBox='0 0 151.41 218.05' width='200' xmlns='http://www.w3.org/2000/svg'>
+          <defs>
+            <style>
+              .cls-1 {
+                fill: none;
+                stroke: #4d4d4d;
+                stroke-miterlimit: 10;
+                stroke-width: 6px;
+              }
+            </style>
+          </defs>
+          <polygon class='cls-1' points='129.28 142.46 144.19 136.53 144.19 206.13 10.28 206.13 10.28 134.53 30.22 142.46 54.99 132.61 79.75 142.46 104.52 132.61 129.28 142.46'/>
+          <polygon class='cls-1' points='144.19 55.06 144.19 106.5 129.28 112.43 104.52 102.58 79.75 112.43 54.99 102.58 30.22 112.43 10.28 104.5 10.28 11.99 101.12 11.99 144.19 55.06'/>
+          <polyline class='cls-1' points='101.12 12 101.12 55.06 144.18 55.06'/>
+          <line class='cls-1' x1='26.78' x2='132.72' y1='71.96' y2='71.96'/>
+          <line class='cls-1' x1='26.78' x2='132.72' y1='87.86' y2='87.86'/>
+          <line class='cls-1' x1='26.78' x2='132.72' y1='162.45' y2='162.45'/>
+          <line class='cls-1' x1='26.78' x2='89.61' y1='178.35' y2='178.35'/>
+        </svg>
+      </div>
+
+      <div class='flex flex-col items-start'>
+        
+        <div class='text-7xl font-bold text-blue-600 mb-4'>404</div>
+        <h1 class='text-2xl md:text-3xl font-semibold text-gray-800 mb-2'>
+          Page Not Found
+        </h1>
+        <p class='text-gray-600 mb-6 max-w-sm'>
+          Sorry, the page you&#39;re looking for doesn&#39;t exist, has been moved, or
+          was never here to begin with.
+        </p>
+        <a class='inline-flex px-6 py-3 bg-blue-600 text-white rounded-full text-sm font-medium hover:bg-blue-700 transition duration-200' href='/'>Go Back Home</a>
+      </div>
+    </div>
+      </b:if>
+      
+      <!-- index -->
+      <b:if cond='!data:view.isHomepage and !data:view.isError'>
+		     <!-- Grid 2 kolom: Utama + List -->
+    	<div class='container mx-auto pt-8'>
+          <!-- container card list -->
+
+            <b:section id='blog-container'>
+              <b:widget id='Blog1' locked='false' title='Blog Posts' type='Blog' version='2' visible='true'>
+                <b:widget-settings>
+                  <b:widget-setting name='showDateHeader'>false</b:widget-setting>
+                  <b:widget-setting name='style.textcolor'>#ffffff</b:widget-setting>
+                  <b:widget-setting name='showShareButtons'>false</b:widget-setting>
+                  <b:widget-setting name='showCommentLink'>true</b:widget-setting>
+                  <b:widget-setting name='style.urlcolor'>#ffffff</b:widget-setting>
+                  <b:widget-setting name='showAuthor'>true</b:widget-setting>
+                  <b:widget-setting name='style.linkcolor'>#ffffff</b:widget-setting>
+                  <b:widget-setting name='style.unittype'>TextAndImage</b:widget-setting>
+                  <b:widget-setting name='style.bgcolor'>#ffffff</b:widget-setting>
+                  <b:widget-setting name='reactionsLabel'/>
+                  <b:widget-setting name='showAuthorProfile'>false</b:widget-setting>
+                  <b:widget-setting name='style.layout'>1x1</b:widget-setting>
+                  <b:widget-setting name='showLabels'>true</b:widget-setting>
+                  <b:widget-setting name='showLocation'>true</b:widget-setting>
+                  <b:widget-setting name='showTimestamp'>true</b:widget-setting>
+                  <b:widget-setting name='postsPerAd'>1</b:widget-setting>
+                  <b:widget-setting name='showBacklinks'>false</b:widget-setting>
+                  <b:widget-setting name='style.bordercolor'>#ffffff</b:widget-setting>
+                  <b:widget-setting name='showInlineAds'>false</b:widget-setting>
+                  <b:widget-setting name='showReactions'>false</b:widget-setting>
+                </b:widget-settings>
+                <b:includable id='main' var='this'>
+          			<div class='container'>
+                      <b:loop index='i' values='data:posts' var='post'>
+                          <b:include data='post' name='postCommentsAndAd'/>
+                      </b:loop>
+                  	</div>
+
+                  <b:include cond='data:view.isMultipleItems' name='postPagination'/>
+                  <b:include name='feedLinks'/>
+                  <b:if cond='data:blog.isGoogleEverywhereLinkTooltipEnabled'>
+                    <b:include name='tooltipCss'/>
+                  </b:if>
+                </b:includable>
+                <b:includable id='aboutPostAuthor'>
+                  <div class='author-name'>
+                    <a class='g-profile' expr:href='data:post.author.profileUrl' rel='author' title='author profile'>
+                      <span>
+                        <data:post.author.name/>
+                      </span>
+                    </a>
+                  </div>
+                  <div>
+                    <span class='author-desc'>
+                      <data:post.author.aboutMe/>
+                    </span>
+                  </div>
+              	</b:includable>
+                <b:includable id='addComments'>
+      <a expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+        <b:message name='messages.postAComment'/>
+      </a>
+    </b:includable>
+                <b:includable id='blogThisShare'>
+      <b:with value='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=270,width=475\&quot;); return false;&quot;' var='onclick'>
+        <b:include name='platformShare'/>
+      </b:with>
+    </b:includable>
+                <b:includable id='bylineByName' var='byline'>
+      <b:switch var='data:byline.name'>
+      <b:case value='share'/>
+        <b:include cond='data:post.shareUrl' name='postShareButtons'/>
+      <b:case value='comments'/>
+        <b:include cond='data:post.allowComments' name='postCommentsLink'/>
+      <b:case value='location'/>
+        <b:include cond='data:post.location' name='postLocation'/>
+      <b:case value='timestamp'/>
+        <b:include cond='not data:view.isPage' name='postTimestamp'/>
+      <b:case value='author'/>
+        <b:include name='postAuthor'/>
+      <b:case value='labels'/>
+        <b:include cond='data:post.labels' name='postLabels'/>
+      <b:case value='icons'/>
+        <b:include cond='data:post.emailPostUrl' name='emailPostIcon'/>
+      </b:switch>
+    </b:includable>
+                <b:includable id='bylineRegion' var='regionItems'>
+                <b:loop values='data:regionItems' var='byline'>
+                  <b:include data='byline' name='bylineByName'/>
+                </b:loop>
+              </b:includable>
+                <b:includable id='commentAuthorAvatar'>
+      <div class='avatar-image-container'>
+        <img class='author-avatar' expr:src='data:comment.authorAvatarSrc' height='35' width='35'/>
+      </div>
+    </b:includable>
+                <b:includable id='commentDeleteIcon' var='comment'>
+      <span expr:class='&quot;item-control &quot; + data:comment.adminClass'>
+        <b:if cond='data:showCmtPopup'>
+          <div class='goog-toggle-button'>
+            <div class='goog-inline-block comment-action-icon'/>
+          </div>
+        <b:else/>
+          <a class='comment-delete' expr:href='data:comment.deleteUrl' expr:title='data:messages.deleteComment'>
+            <img src='https://resources.blogblog.com/img/icon_delete13.gif'/>
+          </a>
+        </b:if>
+      </span>
+    </b:includable>
+                <b:includable id='commentForm' var='post'>
+      <div class='comment-form'>
+        <a name='comment-form'/>
+        <h4 id='comment-post-message'><data:messages.postAComment/></h4>
+        <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+          <p><data:this.messages.blogComment/></p>
+        </b:if>
+        <b:include data='post' name='commentFormIframeSrc'/>
+        <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+        <data:post.cmtfpIframe/>
+        <script type='text/javascript'>
+          BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+        </script>
+      </div>
+    </b:includable>
+                <b:includable id='commentFormIframeSrc' var='post'>
+      <a expr:href='data:post.commentFormIframeSrc' id='comment-editor-src'/>
+    </b:includable>
+                <b:includable id='commentItem' var='comment'>
+      <div class='comment' expr:id='&quot;c&quot; + data:comment.id'>
+        <b:include cond='data:blog.enabledCommentProfileImages' name='commentAuthorAvatar'/>
+
+        <div class='comment-block'>
+          <div class='comment-author'>
+            <b:if cond='data:comment.authorUrl'>
+              <b:message name='messages.authorSaidWithLink'>
+                <b:param expr:value='data:comment.author' name='authorName'/>
+                <b:param expr:value='data:comment.authorUrl' name='authorUrl'/>
+              </b:message>
+            <b:else/>
+              <b:message name='messages.authorSaid'>
+                <b:param expr:value='data:comment.author' name='authorName'/>
+              </b:message>
+            </b:if>
+          </div>
+          <div expr:class='&quot;comment-body&quot; + (data:comment.isDeleted ? &quot; deleted&quot; : &quot;&quot;)'>
+            <data:comment.body/>
+          </div>
+          <div class='comment-footer'>
+            <span class='comment-timestamp'>
+              <a expr:href='data:comment.url' title='comment permalink'>
+                <data:comment.timestamp/>
+              </a>
+              <b:include data='comment' name='commentDeleteIcon'/>
+            </span>
+          </div>
+        </div>
+      </div>
+    </b:includable>
+                <b:includable id='commentList' var='comments'>
+      <div id='comments-block'>
+        <b:loop values='data:comments' var='comment'>
+          <b:include data='comment' name='commentItem'/>
+        </b:loop>
+      </div>
+    </b:includable>
+                <b:includable id='commentPicker' var='post'>
+      <b:if cond='data:post.showThreadedComments'>
+        <b:include data='post' name='threadedComments'/>
+      <b:else/>
+        <b:include data='post' name='comments'/>
+      </b:if>
+    </b:includable>
+                <b:includable id='comments' var='post'>
+      <section expr:class='&quot;comments&quot; + (data:post.embedCommentForm ? &quot; embed&quot; : &quot;&quot;)' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+        <a name='comments'/>
+        <b:if cond='data:post.allowComments'>
+
+          <b:include name='commentsTitle'/>
+
+          <div expr:id='data:widget.instanceId + &quot;_comments-block-wrapper&quot;'>
+            <b:include cond='data:post.comments' data='post.comments' name='commentList'/>
+          </div>
+
+          <b:if cond='data:post.commentPagingRequired'>
+            <div class='paging-control-container'>
+              <b:if cond='data:post.hasOlderLinks'>
+                <a expr:class='data:post.oldLinkClass' expr:href='data:post.oldestLinkUrl'>
+                  <data:messages.oldest/>
+                </a>
+                <a expr:class='data:post.oldLinkClass' expr:href='data:post.olderLinkUrl'>
+                  <data:messages.older/>
+                </a>
+              </b:if>
+
+              <span class='comment-range-text'>
+                <data:post.commentRangeText/>
+              </span>
+
+              <b:if cond='data:post.hasNewerLinks'>
+                <a expr:class='data:post.newLinkClass' expr:href='data:post.newerLinkUrl'>
+                  <data:messages.newer/>
+                </a>
+                <a expr:class='data:post.newLinkClass' expr:href='data:post.newestLinkUrl'>
+                  <data:messages.newest/>
+                </a>
+              </b:if>
+            </div>
+          </b:if>
+
+          <div class='footer'>
+            <b:if cond='data:post.embedCommentForm'>
+              <b:if cond='data:post.allowNewComments'>
+                <b:include data='post' name='commentForm'/>
+              <b:else/>
+                <data:post.noNewCommentsText/>
+              </b:if>
+            <b:else/>
+              <b:if cond='data:post.allowComments'>
+                <b:include data='post' name='addComments'/>
+              </b:if>
+            </b:if>
+          </div>
+        </b:if>
+        <b:if cond='data:showCmtPopup'>
+          <div id='comment-popup'>
+            <iframe allowtransparency='allowtransparency' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+            </iframe>
+          </div>
+        </b:if>
+      </section>
+    </b:includable>
+                <b:includable id='commentsLink'>
+      <a class='comment-link' expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+        <b:if cond='data:post.numberOfComments &gt; 0'>
+          <b:message name='messages.numberOfComments'>
+            <b:param expr:value='data:post.numberOfComments' name='numComments'/>
+          </b:message>
+        <b:else/>
+          <data:messages.postAComment/>
+        </b:if>
+      </a>
+    </b:includable>
+                <b:includable id='commentsLinkIframe'>
+                  <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+                </b:includable>
+                <b:includable id='commentsTitle'>
+      <h3 class='title'><data:messages.comments/></h3>
+    </b:includable>
+                <b:includable id='defaultAdUnit'>
+      <ins class='adsbygoogle' data-ad-format='auto' expr:data-ad-client='data:adClientId ?: data:blog.adsenseClientId' expr:data-ad-host='data:blog.adsenseHostId' expr:style='data:style ?: &quot;display: block;&quot;'>
+        <b:attr cond='not data:blog.analytics4' expr:value='data:blog.analyticsAccountNumber' name='data-analytics-uacct'/>
+      </ins>
+      <script>
+       (adsbygoogle = window.adsbygoogle || []).push({});
+      </script>
+    </b:includable>
+                <b:includable id='emailPostIcon'>
+      <span class='byline post-icons'>
+        <!-- email post links -->
+        <span class='item-action'>
+          <a expr:href='data:post.emailPostUrl' expr:title='data:messages.emailPost'>
+            <b:include data='{ iconClass: &quot;touch-icon sharing-icon&quot; }' name='emailIcon'/>
+          </a>
+        </span>
+      </span>
+    </b:includable>
+                <b:includable id='facebookShare'>
+      <b:with value='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=430,width=640\&quot;); return false;&quot;' var='onclick'>
+        <b:include name='platformShare'/>
+      </b:with>
+    </b:includable>
+                <b:includable id='feedLinks'>
+      <b:if cond='!data:view.isPost'> <!-- Blog feed links -->
+        <b:if cond='data:feedLinks'>
+          <div class='blog-feeds'>
+            <b:include data='feedLinks' name='feedLinksBody'/>
+          </div>
+        </b:if>
+      <b:else/> <!--Post feed links -->
+        <div class='post-feeds'>
+          <b:loop values='data:posts' var='post'>
+            <b:if cond='data:post.allowComments and data:post.feedLinks'>
+              <b:include data='post.feedLinks' name='feedLinksBody'/>
+            </b:if>
+          </b:loop>
+        </div>
+      </b:if>
+    </b:includable>
+                <b:includable id='feedLinksBody' var='links'>
+      <div class='feed-links'>
+      <data:messages.subscribeTo/>
+      <b:loop values='data:links' var='f'>
+         <a class='feed-link' expr:href='data:f.url' expr:type='data:f.mimeType' target='_blank'><data:f.name/> (<data:f.feedType/>)</a>
+      </b:loop>
+      </div>
+    </b:includable>
+                <b:includable id='footerBylines'>
+      <b:if cond='data:widgets.Blog.first.footerBylines'>
+        <b:loop index='i' values='data:widgets.Blog.first.footerBylines' var='region'>
+          <b:if cond='not data:region.items.empty'>
+            <div expr:class='&quot;post-footer-line post-footer-line-&quot; + (data:i + 1)'>
+              <b:with value='&quot;footer-&quot; + (data:i + 1)' var='regionName'>
+                <b:include data='region.items' name='bylineRegion'/>
+              </b:with>
+            </div>
+          </b:if>
+        </b:loop>
+      </b:if>
+    </b:includable>
+                <b:includable id='googlePlusShare'>
+    </b:includable>
+                <b:includable id='headerByline'>
+      <b:if cond='data:widgets.Blog.first.headerByline'>
+        <div class='post-header'>
+          <div class='post-header-line-1'>
+            <b:with value='&quot;header-1&quot;' var='regionName'>
+              <b:include data='data:widgets.Blog.first.headerByline.items' name='bylineRegion'/>
+            </b:with>
+          </div>
+        </div>
+      </b:if>
+    </b:includable>
+                <b:includable id='homePageLink'>
+      <a class='home-link' expr:href='data:blog.homepageUrl'>
+        <data:messages.home/>
+      </a>
+    </b:includable>
+                <b:includable id='iframeComments' var='post'>
+      <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+    </b:includable>
+                <b:includable id='inlineAd' var='post'>
+      <b:if cond='!data:view.isPreview'>
+        <b:if cond='data:this.adCode or data:this.adClientId or data:blog.adsenseClientId'>
+          <!-- Ad -->
+          <div class='inline-ad'>
+            <b:if cond='data:this.adCode != &quot;&quot;'>
+              <data:this.adCode/>
+            <b:else/>
+              <b:include cond='data:this.adClientId or data:blog.adsenseClientId' name='defaultAdUnit'/>
+            </b:if>
+          </div>
+        </b:if>
+      <b:else/>
+        <div class='inline-ad'>
+          <div class='inline-ad-placeholder'>
+            <span><b:message name='messages.adsGoHere'/></span>
+          </div>
+        </div>
+      </b:if>
+    </b:includable>
+                <b:includable id='linkShare'>
+      <b:with value='&quot;window.prompt(\&quot;Copy to clipboard: Ctrl+C, Enter\&quot;, \&quot;&quot; + data:originalUrl + &quot;\&quot;); return false;&quot;' var='onclick'>
+        <b:include name='platformShare'/>
+      </b:with>
+    </b:includable>
+                <b:includable id='nextPageLink'>
+      <a class='blog-pager-older-link' expr:href='data:olderPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-older-link&quot;' expr:title='data:messages.olderPosts'>
+        <data:messages.olderPosts/>
+      </a>
+    </b:includable>
+                <b:includable id='otherSharingButton'>
+      <span class='sharing-platform-button sharing-element-other' expr:aria-label='data:messages.shareToOtherApps.escaped' expr:data-url='data:originalUrl' expr:title='data:messages.shareToOtherApps.escaped' role='menuitem' tabindex='-1'>
+        <b:with value='{key: &quot;sharingOther&quot;}' var='platform'>
+          <b:include name='sharingPlatformIcon'/>
+        </b:with>
+        <span class='platform-sharing-text'><data:messages.shareOtherApps.escaped/></span>
+      </span>
+    </b:includable>
+                <b:includable id='platformShare'>
+      <a expr:class='&quot;goog-inline-block sharing-&quot; + data:platform.key' expr:data-url='data:originalUrl' expr:href='data:shareUrl + &quot;&amp;target=&quot; + data:platform.target' expr:onclick='data:onclick ? data:onclick : &quot;&quot;' expr:title='data:platform.shareMessage' target='_blank'>
+        <span class='share-button-link-text'>
+          <data:platform.shareMessage/>
+        </span>
+      </a>
+    </b:includable>
+                <b:includable id='post' var='post'>
+                  
+                <!--  <b:if cond='data:view.isPage'>
+                    <b:include name='staticPage'/>
+                <b:elseif cond='data:view.isPost'/>
+                    <b:include name='singlePost'/>
+                <b:else/>
+                    <b:include name='indexPage'/>
+                </b:if> -->
+                  
+                  <!-- single item post -->
+                  <b:if cond='data:view.isSingleItem and data:view.isPost'>
+                    <!-- Single Post Section Template with Breadcrumbs -->
+                    <div class='w-3xl max-w-full mx-auto py-8 px-4 sm:px-6 lg:px-0' id='single-post'>
+
+                      <!-- Breadcrumbs -->
+                      <nav class='text-sm mb-4'>
+                        <ol class='flex text-neutral-400 gap-2'>
+                          <li><a class='hover:underline' href='/'>Home</a></li>
+                          <li>/</li>
+                          <b:loop values='data:post.labels' var='label'>
+                            <li>
+                              <a class='hover:underline' expr:href='data:label.url'><data:label.name/></a>
+                            </li>
+                            <li>/</li>
+                          </b:loop>
+                          <li class='truncate text-neutral-500'><data:post.title/></li>
+                        </ol>
+                      </nav>
+
+                      <!-- Post Title -->
+                      <h1 class='text-4xl font-bold tracking-tight text-gray-900 mb-2 capitalize'>
+                        <data:post.title/>
+                      </h1>
+
+                      <!-- Metadata -->
+                      <div class='text-sm text-neutral-500 mb-10 font-sans'>
+                        <span>By 
+                          <a class='text-black font-semibold hover:underline' expr:href='data:post.author.profileUrl'>
+                            <data:post.author.name/>
+                          </a>
+                        </span> &#183; 
+                        <span><data:post.date/></span>
+                      </div>
+
+                      <!-- Post Content -->
+                      <article class='prose lg:prose-xl prose-neutral font-serif text-gray-800 text-lg tracking-normal leading-relaxed'>
+                        <data:post.body/>
+                      </article>
+
+                      <!-- Tags -->
+                      <div class='mt-12 pt-8 border-t'>
+                        <div class='flex flex-wrap gap-2'>
+                          <b:loop values='data:post.labels' var='label'>
+                            <a class='text-sm font-medium text-neutral-700 bg-neutral-200 hover:bg-neutral-300 rounded-full px-3 py-1 transition' expr:href='data:label.url'>
+                              #<data:label.name/>
+                            </a>
+                          </b:loop>
+                        </div>
+                      </div>
+
+                      <!-- Comments
+                      <div class='mt-16 border-t pt-6'>
+                        <h3 class='text-2xl font-semibold text-gray-900 mb-6 font-sans'>Responses</h3>
+                        <b:loop values='data:post.comments' var='comment'>
+                          <div class='flex gap-4 mb-6'>
+                            <img class='rounded-full w-10 h-10' expr:src='data:comment.author.avatar'/>
+                            <div>
+                              <span class='block font-semibold'><data:comment.author.name/></span>
+                              <span class='text-sm text-neutral-500'>on <data:comment.date/></span>
+                              <p class='mt-2 text-neutral-800'><data:comment.content/></p>
+                            </div>
+                          </div>
+                        </b:loop>
+                      </div> -->
+                    </div>
+                  </b:if>
+                  <!-- single item page -->
+                  <b:if cond='data:view.isSingleItem and data:view.isPage'>
+                    <div class='max-w-6xl mx-auto py-8 px-4 sm:px-6 lg:px-0' id='single-page'>
+
+                      <!-- Breadcrumbs -->
+                      <nav class='text-sm mb-4'>
+                        <ol class='flex text-neutral-400 gap-2'>
+                          <li><a class='hover:underline' href='/'>Home</a></li>
+                          <li>/</li>
+                          <b:loop values='data:post.labels' var='label'>
+                            <li>
+                              <a class='hover:underline' expr:href='data:label.url'><data:label.name/></a>
+                            </li>
+                            <li>/</li>
+                          </b:loop>
+                          <li class='truncate text-neutral-500'><data:post.title/></li>
+                        </ol>
+                      </nav>
+
+                      <!-- Post Title -->
+                      <h1 class='text-4xl font-bold tracking-tight text-gray-900 mb-2 capitalize'>
+                        <data:post.title/>
+                      </h1>
+
+                      <!-- Metadata -->
+                      <div class='text-sm text-neutral-500 mb-10 font-sans'>
+                        <span>By 
+                          <a class='text-black font-semibold hover:underline' expr:href='data:post.author.profileUrl'>
+                            <data:post.author.name/>
+                          </a>
+                        </span> &#183; 
+                        <span><data:post.date/></span>
+                      </div>
+
+                      <!-- Post Content -->
+                      <article class='prose lg:prose-xl prose-neutral font-serif text-gray-800 text-lg tracking-normal leading-relaxed'>
+                        <data:post.body/>
+                      </article>
+
+                      <!-- Tags -->
+                      <div class='mt-12 pt-8 border-t'>
+                        <div class='flex flex-wrap gap-2'>
+                          <b:loop values='data:post.labels' var='label'>
+                            <a class='text-sm font-medium text-neutral-700 bg-neutral-200 hover:bg-neutral-300 rounded-full px-3 py-1 transition' expr:href='data:label.url'>
+                              #<data:label.name/>
+                            </a>
+                          </b:loop>
+                        </div>
+                      </div>
+
+                      <!-- Comments -->
+                      <div class='mt-16 border-t pt-6'>
+                        <h3 class='text-2xl font-semibold text-gray-900 mb-6 font-sans'>Responses</h3>
+                        <b:loop values='data:post.comments' var='comment'>
+                          <div class='flex gap-4 mb-6'>
+                            <img class='rounded-full w-10 h-10' expr:src='data:comment.author.avatar'/>
+                            <div>
+                              <span class='block font-semibold'><data:comment.author.name/></span>
+                              <span class='text-sm text-neutral-500'>on <data:comment.date/></span>
+                              <p class='mt-2 text-neutral-800'><data:comment.content/></p>
+                            </div>
+                          </div>
+                        </b:loop>
+                      </div>
+                    </div>
+                  </b:if>
+                
+                  <!-- all posts -->
+                  <b:if cond='data:view.isMultipleItems'>
+                    <!-- list of cards-->
+                    <div class='flex flex-col lg:max-w-3xl lg:mx-auto md:flex-row gap-4 items-start cursor-pointer hover:shadow-xl hover:bg-white hover:translate-x-2 transition-all p-4 rounded-2xl'>
+                      <!-- TODO Fix mobile version -->
+                      
+                        <b:if cond='data:post.featuredImage'>
+                          <img class='w-full md:w-40 md:max-w-40 md:min-w-40 h-40 max-h-40 md:w-40 md:max-w-40 object-cover rounded-xl block' expr:src='data:post.featuredImage'/>
+                          <b:else/>
+                          <img class='w-full md:w-40 md:max-w-40 md:min-w-40 h-40 max-h-40 md:w-40 md:max-w-40 object-cover rounded-xl block' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjF89Q_zVUMWdYcuGUIeGjFKqnoqpVylThhYNYOWAWixfzdlTwTiuiB2gLfgyPLhKb7EYuzXoR6is_R_KP13vStDwkF9Aa0jYdIvCWe-Jf2kYIGZrZs9hydTfkx7M_s1fjOQwUwMMsYRcq1wsGKsxA7F57NiZY8RVle69pbu_4qeiVX4BZWjuMLt96NUeO7/s16000/thumbnail-not-available.png'/>
+                        </b:if>
+                      
+                      <div class='flex flex-col gap-2'>
+                        <a expr:href='data:post.url'><h3 class='text-black text-xl font-bold line-clamp-2 pr-16'>
+                          <data:post.title/>
+                          </h3></a>
+                        <div class='post-snippet text-neutral-800 text-sm line-clamp-3'>
+                          <data:post.body snippet='true'/>
+                        </div>
+                        <div class='flex gap-4'>
+                          <b:loop values='data:post.labels' var='label'>
+                            <a class='text-xs font-semibold px-4 py-1 bg-gray-300 rounded-md' expr:href='data:label.url'><data:label.name/></a>
+                          </b:loop>
+                        </div>
+                      </div>
+                      
+                    </div>
+                  </b:if>
+
+                </b:includable>
+                <b:includable id='postAuthor'>
+      <span class='byline post-author vcard'>
+        <span class='post-author-label'>
+          <data:byline.label/>
+        </span>
+        <span class='fn'>
+          <b:if cond='data:post.author.profileUrl'>
+            <meta expr:content='data:post.author.profileUrl'/>
+            <a class='g-profile' expr:href='data:post.author.profileUrl' rel='author' title='author profile'>
+              <span><data:post.author.name/></span>
+            </a>
+          <b:else/>
+            <span><data:post.author.name/></span>
+          </b:if>
+        </span>
+      </span>
+    </b:includable>
+                <b:includable id='postBody' var='post'>
+      <!-- If metaDescription is empty, use the post body as the schema.org description too, for G+/FB snippeting. -->
+      <div class='post-body entry-content float-container' expr:id='&quot;post-body-&quot; + data:post.id'>
+        <data:post.body/>
+      </div>
+    </b:includable>
+                <b:includable id='postBodySnippet' var='post'>
+      <b:include data='post' name='postBody'/>
+    </b:includable>
+                <b:includable id='postCommentsAndAd' var='post'>
+      <article class='post-outer-container'>
+        <!-- Post title and body -->
+        <div class='post-outer'>
+          <b:include data='post' name='post'/>
+        </div>
+
+        <!-- Comments -->
+        <b:include cond='data:view.isSingleItem' data='post' name='commentPicker'/>
+
+        <!-- Show ad inside post container, after comments, if single item. -->
+        <b:include cond='data:view.isSingleItem and data:post.includeAd' data='post' name='inlineAd'/>
+      </article>
+
+      <!-- Show ad outside post container (between posts) for feed pages. -->
+      <b:include cond='data:view.isMultipleItems and data:post.includeAd' data='post' name='inlineAd'/>
+    </b:includable>
+                <b:includable id='postCommentsLink'>
+      <b:if cond='data:view.isMultipleItems'>
+        <span class='byline post-comment-link container'>
+          <b:include cond='data:post.commentSource != 1' name='commentsLink'/>
+        </span>
+      </b:if>
+    </b:includable>
+                <b:includable id='postFooter' var='post'>
+      <div class='post-footer'>
+        <b:include name='footerBylines'/>
+        <b:include data='post' name='postFooterAuthorProfile'/>
+      </div>
+    </b:includable>
+                <b:includable id='postFooterAuthorProfile' var='post'>
+      <b:if cond='data:post.author.aboutMe and data:view.isPost'>
+        <div class='author-profile'>
+          <b:if cond='data:post.author.authorPhoto.url'>
+            <img class='author-image' expr:src='data:post.author.authorPhoto.url' width='50px'/>
+            <div class='author-about'>
+              <b:include data='post' name='aboutPostAuthor'/>
+            </div>
+          <b:else/>
+            <b:include data='post' name='aboutPostAuthor'/>
+          </b:if>
+        </div>
+      </b:if>
+    </b:includable>
+                <b:includable id='postHeader' var='post'>
+      <b:include name='headerByline'/>
+    </b:includable>
+                <b:includable id='postJumpLink' var='post'>
+      <div class='jump-link flat-button'>
+        <a expr:href='data:post.url fragment &quot;more&quot;' expr:title='data:post.title'>
+          <b:eval expr='data:blog.jumpLinkMessage'/>
+        </a>
+      </div>
+    </b:includable>
+                <b:includable id='postLabels'>
+      <span class='byline post-labels'>
+        <span class='byline-label'><data:byline.label/></span>
+        <b:loop index='i' values='data:post.labels' var='label'>
+          <a expr:href='data:label.url' rel='tag'>
+            <data:label.name/>
+          </a>
+        </b:loop>
+      </span>
+    </b:includable>
+                <b:includable id='postLocation'>
+      <span class='byline post-location'>
+        <data:byline.label/>
+        <a expr:href='data:post.location.mapsUrl' target='_blank'><data:post.location.name/></a>
+      </span>
+    </b:includable>
+                <b:includable id='postMeta' var='post'>
+      <b:include data='post' name='postMetadataJSON'/>
+    </b:includable>
+                <b:includable id='postMetadataJSONImage'>
+      &quot;image&quot;: {
+        &quot;@type&quot;: &quot;ImageObject&quot;,
+        <b:if cond='data:post.featuredImage.isResizable'>
+        &quot;url&quot;: &quot;<b:eval expr='resizeImage(data:post.featuredImage, 1200, &quot;1200:630&quot;)'/>&quot;,
+        &quot;height&quot;: 630,
+        &quot;width&quot;: 1200
+        <b:else/>
+        &quot;url&quot;: &quot;https://blogger.googleusercontent.com/img/b/U2hvZWJveA/AVvXsEgfMvYAhAbdHksiBA24JKmb2Tav6K0GviwztID3Cq4VpV96HaJfy0viIu8z1SSw_G9n5FQHZWSRao61M3e58ImahqBtr7LiOUS6m_w59IvDYwjmMcbq3fKW4JSbacqkbxTo8B90dWp0Cese92xfLMPe_tg11g/w1200/&quot;,
+        &quot;height&quot;: 348,
+        &quot;width&quot;: 1200
+        </b:if>
+      },
+    </b:includable>
+                <b:includable id='postMetadataJSONPublisher'>
+     &quot;publisher&quot;: {
+        &quot;@type&quot;: &quot;Organization&quot;,
+        &quot;name&quot;: &quot;Blogger&quot;,
+        &quot;logo&quot;: {
+          &quot;@type&quot;: &quot;ImageObject&quot;,
+          &quot;url&quot;: &quot;https://blogger.googleusercontent.com/img/b/U2hvZWJveA/AVvXsEgfMvYAhAbdHksiBA24JKmb2Tav6K0GviwztID3Cq4VpV96HaJfy0viIu8z1SSw_G9n5FQHZWSRao61M3e58ImahqBtr7LiOUS6m_w59IvDYwjmMcbq3fKW4JSbacqkbxTo8B90dWp0Cese92xfLMPe_tg11g/h60/&quot;,
+          &quot;width&quot;: 206,
+          &quot;height&quot;: 60
+        }
+      },
+    </b:includable>
+                <b:includable id='postPagination'>
+      <div class='blog-pager container' id='blog-pager'>
+        <b:include cond='data:newerPageUrl' name='previousPageLink'/>
+        <b:include cond='data:olderPageUrl' name='nextPageLink'/>
+        <b:include cond='data:view.url != data:blog.homepageUrl' name='homePageLink'/>
+      </div>
+    </b:includable>
+                <b:includable id='postReactions'>
+      <!-- Reaction feature no longer available. The includable is retained for backwards-compatibility. -->
+    </b:includable>
+                <b:includable id='postShareButtons'>
+      <div class='byline post-share-buttons goog-inline-block'>
+        <b:with value='data:sharingId ?: ((data:widget.instanceId ?: &quot;sharing&quot;) + &quot;-&quot; + (data:regionName ?: &quot;byline&quot;) + &quot;-&quot; + data:post.id)' var='sharingId'>
+          <!-- Note: 'sharingButtons' includable is from the default Sharing widget markup. -->
+          <b:include data='{                                                sharingId: data:sharingId,                                                originalUrl: data:post.url,                                                platforms: data:this.sharing.platforms,                                                shareUrl: data:post.shareUrl,                                                shareTitle: data:post.title,                                              }' name='sharingButtons'/>
+        </b:with>
+      </div>
+    </b:includable>
+                <b:includable id='postTimestamp'>
+      <span class='byline post-timestamp'>
+        <data:byline.label/>
+        <b:if cond='data:post.url'>
+          <meta expr:content='data:post.url.canonical'/>
+          <a class='timestamp-link' expr:href='data:post.url' rel='bookmark' title='permanent link'>
+            <time class='published' expr:datetime='data:post.date.iso8601' expr:title='data:post.date.iso8601'>
+              <data:post.date/>
+            </time>
+          </a>
+        </b:if>
+      </span>
+    </b:includable>
+                <b:includable id='postTitle' var='post'>
+      <a expr:name='data:post.id'/>
+      <b:if cond='data:post.title != &quot;&quot;'>
+        <h3 class='post-title entry-title'>
+          <b:if cond='data:post.link or (data:post.url and data:view.url != data:post.url)'>
+            <a expr:href='data:post.link ?: data:post.url'><data:post.title/></a>
+          <b:else/>
+            <data:post.title/>
+          </b:if>
+        </h3>
+      </b:if>
+    </b:includable>
+                <b:includable id='previousPageLink'>
+      <a class='blog-pager-newer-link' expr:href='data:newerPageUrl' expr:id='data:widget.instanceId + &quot;_blog-pager-newer-link&quot;' expr:title='data:messages.newerPosts'>
+        <data:messages.newerPosts/>
+      </a>
+    </b:includable>
+                <b:includable id='sharingButton'>
+      <span expr:aria-label='data:platform.shareMessage' expr:class='&quot;sharing-platform-button sharing-element-&quot; + data:platform.key' expr:data-href='data:shareUrl + &quot;&amp;target=&quot; + data:platform.target' expr:data-url='data:originalUrl' expr:title='data:platform.shareMessage' role='menuitem' tabindex='-1'>
+        <b:include name='sharingPlatformIcon'/>
+        <span class='platform-sharing-text'><data:platform.name/></span>
+      </span>
+    </b:includable>
+                <b:includable id='sharingButtonContent'>
+      <div class='flat-icon-button ripple'>
+        <b:include name='shareIcon'/>
+      </div>
+    </b:includable>
+                <b:includable id='sharingButtons'>
+      <div class='sharing' expr:aria-owns='&quot;sharing-popup-&quot; + data:sharingId' expr:data-title='data:shareTitle'>
+        <button class='sharing-button touch-icon-button' expr:aria-controls='&quot;sharing-popup-&quot; + data:sharingId' expr:aria-label='data:messages.share.escaped' expr:id='&quot;sharing-button-&quot; + data:sharingId' role='button'>
+          <b:include name='sharingButtonContent'/>
+        </button>
+        <b:include name='sharingButtonsMenu'/>
+      </div>
+    </b:includable>
+                <b:includable id='sharingButtonsMenu'>
+      <div class='share-buttons-container'>
+        <ul aria-hidden='true' class='share-buttons hidden' expr:aria-label='data:messages.share.escaped' expr:id='&quot;sharing-popup-&quot; + data:sharingId' role='menu'>
+          <b:loop values='(data:platforms ?: data:blog.sharing.platforms) filter (p =&gt; p.key not in {&quot;blogThis&quot;})' var='platform'>
+            <li>
+              <b:include name='sharingButton'/>
+            </li>
+          </b:loop>
+          <li aria-hidden='true' class='hidden'>
+            <b:include name='otherSharingButton'/>
+          </li>
+        </ul>
+      </div>
+    </b:includable>
+                <b:includable id='sharingPlatformIcon'>
+      <b:include data='{ iconClass: (&quot;touch-icon sharing-&quot; + data:platform.key) }' expr:name='data:platform.key + &quot;Icon&quot;'/>
+    </b:includable>
+                <b:includable id='threadedCommentForm' var='post'>
+      <div class='comment-form'>
+        <a name='comment-form'/>
+        <h4 id='comment-post-message'><data:messages.postAComment/></h4>
+        <b:if cond='data:this.messages.blogComment != &quot;&quot;'>
+          <p><data:this.messages.blogComment/></p>
+        </b:if>
+        <b:include data='post' name='commentFormIframeSrc'/>
+        <iframe allowtransparency='allowtransparency' class='blogger-iframe-colorize blogger-comment-from-post' expr:height='data:cmtIframeInitialHeight ?: &quot;90px&quot;' frameborder='0' id='comment-editor' name='comment-editor' src='' width='100%'/>
+        <data:post.cmtfpIframe/>
+        <script type='text/javascript'>
+          BLOG_CMT_createIframe(&#39;<data:post.appRpcRelayPath/>&#39;);
+        </script>
+      </div>
+    </b:includable>
+                <b:includable id='threadedCommentJs' var='post'>
+      <script async='async' expr:src='data:post.commentSrc' type='text/javascript'/>
+      <b:template-script inline='true' name='threaded_comments'/>
+      <script type='text/javascript'>
+        blogger.widgets.blog.initThreadedComments(
+            <data:post.commentJso/>,
+            <data:post.commentMsgs/>,
+            <data:post.commentConfig/>);
+      </script>
+    </b:includable>
+                <b:includable id='threadedComments' var='post'>
+      <section class='comments threaded' expr:data-embed='data:post.embedCommentForm' expr:data-num-comments='data:post.numberOfComments' id='comments'>
+        <a name='comments'/>
+
+        <b:include name='commentsTitle'/>
+
+        <div class='comments-content'>
+          <b:if cond='data:post.embedCommentForm'>
+            <b:include data='post' name='threadedCommentJs'/>
+          </b:if>
+          <div id='comment-holder'>
+             <data:post.commentHtml/>
+          </div>
+        </div>
+
+        <p class='comment-footer'>
+          <b:if cond='data:post.allowNewComments'>
+            <b:include data='post' name='threadedCommentForm'/>
+          <b:else/>
+            <data:post.noNewCommentsText/>
+          </b:if>
+          <b:if cond='data:post.showManageComments'>
+            <b:include data='post' name='manageComments'/>
+          </b:if>
+        </p>
+
+        <b:if cond='data:showCmtPopup'>
+          <div id='comment-popup'>
+            <iframe allowtransparency='allowtransparency' frameborder='0' id='comment-actions' name='comment-actions' scrolling='no'>
+            </iframe>
+          </div>
+        </b:if>
+      </section>
+    </b:includable>
+                <b:includable id='tooltipCss'>
+  <!-- LINT.IfChange -->
+  <style>
+    .post-body a.b-tooltip-container {
+      position: relative;
+      display: inline-block;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip {
+      position: absolute;
+      top: 100%;
+      left: 50%;
+      transform: translate(-20%, 1px);
+      visibility: hidden;
+      opacity: 0;
+      z-index: 1;
+      transition: opacity 0.2s ease-in-out;
+    }
+
+    .post-body a.b-tooltip-container .b-tooltip iframe {
+      width: 200px;
+      height: 198px;
+      max-width: none;
+      border: none;
+      border-radius: 20px;
+      box-shadow: 1px 1px 3px 1px rgba(0, 0, 0, 0.2);
+    }
+
+    .post-body a.b-tooltip-container:hover .b-tooltip {
+      visibility: visible;
+      opacity: 1;
+    }
+  </style>
+  <!-- LINT.ThenChange(//depot/google3/java/com/google/blogger/b2/layouts/widgets/v2-style.css) -->
+</b:includable>
+              </b:widget>
+            </b:section>
+         
+          <div class='flex flex-row flex-wrap items-center justify-center gap-4 p-8 bg-gray-200 text-black gap-4'>
+            <b:section id='popular-posts-container'>
+              <b:widget id='PopularPosts1' locked='false' title='' type='PopularPosts' version='2' visible='true'>
+                <b:widget-settings>
+                  <b:widget-setting name='numItemsToShow'>6</b:widget-setting>
+                  <b:widget-setting name='showThumbnails'>true</b:widget-setting>
+                  <b:widget-setting name='showSnippets'>true</b:widget-setting>
+                  <b:widget-setting name='timeRange'>LAST_YEAR</b:widget-setting>
+                </b:widget-settings>
+                <b:includable id='main' var='this'>
+                  <b:include name='widget-title'/>
+                  <h3 class='text-2xl font-semibold py-4 text-center py-8'>More Innovation and Collaboration at LPPM Yudharta</h3>
+                  <div class='max-w-6xl grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6'>
+                    <b:loop values='data:posts' var='post'>
+                      <div class='flex flex-col bg-white border border-gray-200 rounded-lg shadow-lg hover:shadow-xl transition-all  w-full'>
+
+                        <!-- Gambar tanpa link -->
+                        <b:if cond='data:post.featuredImage'>
+                          <img class='w-full h-48 object-cover rounded-t-lg' expr:src='data:post.featuredImage'/>
+                        <b:else/>
+                          <img class='w-full h-48 object-cover rounded-t-lg' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjF89Q_zVUMWdYcuGUIeGjFKqnoqpVylThhYNYOWAWixfzdlTwTiuiB2gLfgyPLhKb7EYuzXoR6is_R_KP13vStDwkF9Aa0jYdIvCWe-Jf2kYIGZrZs9hydTfkx7M_s1fjOQwUwMMsYRcq1wsGKsxA7F57NiZY8RVle69pbu_4qeiVX4BZWjuMLt96NUeO7/s16000/thumbnail-not-available.png'/>
+                        </b:if>
+
+                        <div class='p-4 flex flex-col justify-between h-full'>
+                          <!-- Judul dengan link -->
+                          <a class='text-lg font-semibold text-gray-800 line-clamp-2 mb-2 cursor-pointer hover:text-blue-900 hover:underline underline-offset-2' expr:href='data:post.url'>
+                            <data:post.title/>
+                          </a>
+
+                          <div class='post-snippet text-neutral-800 text-sm line-clamp-3'>
+                                            <data:post.body snippet='true'/>
+                                          </div>
+
+
+                          <!-- Label and author -->
+                          <div class='flex items-center justify-between text-xs mt-2 text-gray-500 mt-6 border-top-2'>
+                            <a class='text-black font-semibold hover:underline' expr:href='data:post.author.profileUrl'>
+                                              By <data:post.author.name/>
+                                            </a>
+                            <div class='flex gap-2'><b:loop values='data:post.labels' var='label'>
+                              <a class='text-xs bg-blue-100 text-blue-800 rounded-full py-1 px-3' expr:href='data:label.url'>
+                                <data:label.name/>
+                              </a>
+                            </b:loop><div>
+                          </div>
+                        </div>
+                      </div>
+                        </div>
+                      </div>
+                    </b:loop>
+</div>
+
+
+                  
+                </b:includable>
+                <b:includable id='blogThisShare'>
+      <b:with value='&quot;window.open(this.href, \\&quot;_blank\\&quot;, \\&quot;height=270,width=475\\&quot;); return false;&quot;' var='onclick'>
+        <b:include name='platformShare'/>
+      </b:with>
+    </b:includable>
+                <b:includable id='bylineByName' var='byline'>
+                  <b:switch var='data:byline.name'>
+                  <b:case value='share'/>
+                    <b:include cond='data:post.shareUrl' name='postShareButtons'/>
+                  <b:case value='comments'/>
+                    <b:include cond='data:post.allowComments' name='postCommentsLink'/>
+                  <b:case value='location'/>
+                    <b:include cond='data:post.location' name='postLocation'/>
+                  <b:case value='timestamp'/>
+                    <b:include cond='not data:view.isPage' name='postTimestamp'/>
+                  <b:case value='author'/>
+                    <b:include name='postAuthor'/>
+                  <b:case value='labels'/>
+                    <b:include cond='data:post.labels' name='postLabels'/>
+                  <b:case value='icons'/>
+                    <b:include cond='data:post.emailPostUrl' name='emailPostIcon'/>
+                  </b:switch>
+                </b:includable>
+                <b:includable id='bylineRegion' var='regionItems'>
+                  <b:loop values='data:regionItems' var='byline'>
+                    <b:include data='byline' name='bylineByName'/>
+                  </b:loop>
+                </b:includable>
+                <b:includable id='commentsLink'>
+                  <a class='comment-link' expr:href='data:post.commentsUrl' expr:onclick='data:post.commentsUrlOnclick'>
+                    <b:if cond='data:post.numberOfComments &gt; 0'>
+                      <b:message name='messages.numberOfComments'>
+                        <b:param expr:value='data:post.numberOfComments' name='numComments'/>
+                      </b:message>
+                    <b:else/>
+                      <data:messages.postAComment/>
+                    </b:if>
+                  </a>
+                </b:includable>
+                <b:includable id='commentsLinkIframe'>
+                  <!-- G+ comments, no longer available. The includable is retained for backwards-compatibility. -->
+                </b:includable>
+                <b:includable id='emailPostIcon'>
+                  <span class='byline post-icons'>
+                    <!-- email post links -->
+                    <span class='item-action'>
+                      <a expr:href='data:post.emailPostUrl' expr:title='data:messages.emailPost'>
+                        <b:include data='{ iconClass: &quot;touch-icon sharing-icon&quot; }' name='emailIcon'/>
+                      </a>
+                    </span>
+                  </span>
+                </b:includable>
+                <b:includable id='facebookShare'>
+                  <b:with value='&quot;window.open(this.href, \&quot;_blank\&quot;, \&quot;height=430,width=640\&quot;); return false;&quot;' var='onclick'>
+                    <b:include name='platformShare'/>
+                  </b:with>
+                </b:includable>
+                <b:includable id='footerBylines'>
+                  <b:if cond='data:widgets.Blog.first.footerBylines'>
+                    <b:loop index='i' values='data:widgets.Blog.first.footerBylines' var='region'>
+                      <b:if cond='not data:region.items.empty'>
+                        <div expr:class='&quot;post-footer-line post-footer-line-&quot; + (data:i + 1)'>
+                          <b:with value='&quot;footer-&quot; + (data:i + 1)' var='regionName'>
+                            <b:include data='region.items' name='bylineRegion'/>
+                          </b:with>
+                        </div>
+                      </b:if>
+                    </b:loop>
+                  </b:if>
+                </b:includable>
+                <b:includable id='googlePlusShare'>
+                </b:includable>
+                <b:includable id='headerByline'>
+                  <b:if cond='data:widgets.Blog.first.headerByline'>
+                    <div class='post-header'>
+                      <div class='post-header-line-1'>
+                        <b:with value='&quot;header-1&quot;' var='regionName'>
+                          <b:include data='data:widgets.Blog.first.headerByline.items' name='bylineRegion'/>
+                        </b:with>
+                      </div>
+                    </div>
+                  </b:if>
+                </b:includable>
+                <b:includable id='linkShare'>
+                  <b:with value='&quot;window.prompt(\&quot;Copy to clipboard: Ctrl+C, Enter\&quot;, \&quot;&quot; + data:originalUrl + &quot;\&quot;); return false;&quot;' var='onclick'>
+                    <b:include name='platformShare'/>
+                  </b:with>
+                </b:includable>
+                <b:includable id='otherSharingButton'>
+                  <span class='sharing-platform-button sharing-element-other' expr:aria-label='data:messages.shareToOtherApps.escaped' expr:data-url='data:originalUrl' expr:title='data:messages.shareToOtherApps.escaped' role='menuitem' tabindex='-1'>
+                    <b:with value='{key: &quot;sharingOther&quot;}' var='platform'>
+                      <b:include name='sharingPlatformIcon'/>
+                    </b:with>
+                    <span class='platform-sharing-text'><data:messages.shareOtherApps.escaped/></span>
+                  </span>
+                </b:includable>
+                <b:includable id='platformShare'>
+                  <a expr:class='&quot;goog-inline-block sharing-&quot; + data:platform.key' expr:data-url='data:originalUrl' expr:href='data:shareUrl + &quot;&amp;target=&quot; + data:platform.target' expr:onclick='data:onclick ? data:onclick : &quot;&quot;' expr:title='data:platform.shareMessage' target='_blank'>
+                    <span class='share-button-link-text'>
+                      <data:platform.shareMessage/>
+                    </span>
+                  </a>
+                </b:includable>
+                <b:includable id='postAuthor'>
+                  <span class='byline post-author vcard'>
+                    <span class='post-author-label'>
+                      <data:byline.label/>
+                    </span>
+                    <span class='fn'>
+                      <b:if cond='data:post.author.profileUrl'>
+                        <meta expr:content='data:post.author.profileUrl'/>
+                        <a class='g-profile' expr:href='data:post.author.profileUrl' rel='author' title='author profile'>
+                          <span><data:post.author.name/></span>
+                        </a>
+                        <b:else/>
+                        <span><data:post.author.name/></span>
+                      </b:if>
+                    </span>
+                  </span>
+                </b:includable>
+                <b:includable id='postCommentsLink'>
+                  <span class='byline post-comment-link container'>
+                    <b:include cond='data:post.commentSource != 1' name='commentsLink'/>
+                  </span>
+                </b:includable>
+                <b:includable id='postJumpLink' var='post'>
+                  <div class='jump-link flat-button'>
+                    <a expr:href='data:post.url fragment &quot;more&quot;' expr:title='data:post.title'>
+                      <b:eval expr='data:blog.jumpLinkMessage'/>
+                    </a>
+                  </div>
+                </b:includable>
+                <b:includable id='postLabels'>
+                  <span class='byline post-labels'>
+                    <span class='byline-label'><data:byline.label/></span>
+                    <b:loop index='i' values='data:post.labels' var='label'>
+                      <a expr:href='data:label.url' rel='tag'>
+                        <data:label.name/>
+                      </a>
+                    </b:loop>
+                  </span>
+                </b:includable>
+                <b:includable id='postLocation'>
+                  <span class='byline post-location'>
+                    <data:byline.label/>
+                    <a expr:href='data:post.location.mapsUrl' target='_blank'><data:post.location.name/></a>
+                  </span>
+                </b:includable>
+                <b:includable id='postReactions'>
+                  <!-- Reaction feature no longer available. The includable is retained for backwards-compatibility. -->
+                </b:includable>
+                <b:includable id='postShareButtons'>
+                  <div class='byline post-share-buttons goog-inline-block'>
+                    <b:with value='data:sharingId ?: ((data:widget.instanceId ?: &quot;sharing&quot;) + &quot;-&quot; + (data:regionName ?: &quot;byline&quot;) + &quot;-&quot; + data:post.id)' var='sharingId'>
+                      <!-- Note: 'sharingButtons' includable is from the default Sharing widget markup. -->
+                      <b:include data='{                                                sharingId: data:sharingId,                                                originalUrl: data:post.url,                                                platforms: data:this.sharing.platforms,                                                shareUrl: data:post.shareUrl,                                                shareTitle: data:post.title,                                              }' name='sharingButtons'/>
+                    </b:with>
+                  </div>
+                </b:includable>
+                <b:includable id='postTimestamp'>
+                  <span class='byline post-timestamp'>
+                    <data:byline.label/>
+                    <b:if cond='data:post.url'>
+                      <meta expr:content='data:post.url.canonical'/>
+                      <a class='timestamp-link' expr:href='data:post.url' rel='bookmark' title='permanent link'>
+                        <time class='published' expr:datetime='data:post.date.iso8601' expr:title='data:post.date.iso8601'>
+                          <data:post.date/>
+                        </time>
+                      </a>
+                    </b:if>
+                  </span>
+                </b:includable>
+                <b:includable id='sharingButton'>
+                  <span expr:aria-label='data:platform.shareMessage' expr:class='&quot;sharing-platform-button sharing-element-&quot; + data:platform.key' expr:data-href='data:shareUrl + &quot;&amp;target=&quot; + data:platform.target' expr:data-url='data:originalUrl' expr:title='data:platform.shareMessage' role='menuitem' tabindex='-1'>
+                    <b:include name='sharingPlatformIcon'/>
+                    <span class='platform-sharing-text'><data:platform.name/></span>
+                  </span>
+                </b:includable>
+                <b:includable id='sharingButtonContent'>
+                  <div class='flat-icon-button ripple'>
+                    <b:include name='shareIcon'/>
+                  </div>
+                </b:includable>
+                <b:includable id='sharingButtons'>
+                  <div class='sharing' expr:aria-owns='&quot;sharing-popup-&quot; + data:sharingId' expr:data-title='data:shareTitle'>
+                    <button class='sharing-button touch-icon-button' expr:aria-controls='&quot;sharing-popup-&quot; + data:sharingId' expr:aria-label='data:messages.share.escaped' expr:id='&quot;sharing-button-&quot; + data:sharingId' role='button'>
+                      <b:include name='sharingButtonContent'/>
+                    </button>
+                    <b:include name='sharingButtonsMenu'/>
+                  </div>
+                </b:includable>
+                <b:includable id='sharingButtonsMenu'>
+                  <div class='share-buttons-container'>
+                    <ul aria-hidden='true' class='share-buttons hidden' expr:aria-label='data:messages.share.escaped' expr:id='&quot;sharing-popup-&quot; + data:sharingId' role='menu'>
+                      <b:loop values='(data:platforms ?: data:blog.sharing.platforms) filter (p =&gt; p.key not in {&quot;blogThis&quot;})' var='platform'>
+                        <li>
+                          <b:include name='sharingButton'/>
+                        </li>
+                      </b:loop>
+                      <li aria-hidden='true' class='hidden'>
+                        <b:include name='otherSharingButton'/>
+                      </li>
+                    </ul>
+                  </div>
+                </b:includable>
+                <b:includable id='sharingPlatformIcon'>
+                  <b:include data='{ iconClass: (&quot;touch-icon sharing-&quot; + data:platform.key) }' expr:name='data:platform.key + &quot;Icon&quot;'/>
+                </b:includable>
+                <b:includable id='snippetedPostByline'>
+                  <b:with value='(data:widgets first (w =&gt; w.type == &quot;Blog&quot;)).allBylineItems' var='blogBylines'>
+                    <div class='item-byline'>
+                      <b:with value='data:blogBylines first (i =&gt; i.name == &quot;author&quot;)' var='byline'>
+                        <b:include cond='data:byline and data:this.postDisplay.showAuthor' data='post' name='postAuthor'/>
+                      </b:with>
+                      <b:with value='data:blogBylines first (i =&gt; i.name == &quot;timestamp&quot;)' var='byline'>
+                        <b:include cond='data:byline and data:this.postDisplay.showDate' data='post' name='postTimestamp'/>
+                      </b:with>
+                    </div>
+                  </b:with>
+                </b:includable>
+                <b:includable id='snippetedPostContent'>
+                  <div class='post-content'>
+                    <b:include cond='data:this.postDisplay.showTitle' name='snippetedPostTitle'/>
+                    <b:include cond='data:this.postDisplay.showSnippet' data='post' name='postSnippet'/>
+                  </div>
+                </b:includable>
+                <b:includable id='snippetedPostThumbnail'>
+                  <div class='item-thumbnail'>
+                    <a expr:href='data:post.url'>
+                      <b:include data='{                         image: data:post.featuredImage,                         imageSizes: [72, 144],                         imageRatio: &quot;1:1&quot;,                         sourceSizes: &quot;72px&quot;                        }' name='responsiveImage'/>
+                    </a>
+                  </div>
+                </b:includable>
+                <b:includable id='snippetedPostTitle'>
+                  <b:if cond='data:post.title != &quot;&quot;'>
+                    <h3 class='post-title'><a expr:href='data:post.url'><data:post.title/></a></h3>
+                  </b:if>
+                </b:includable>
+                <b:includable id='snippetedPosts'>
+                  <div role='feed'>
+                    <!-- Don't render the post that we're currently already looking at. -->
+                    <b:loop values='data:posts filter (p =&gt; p.id != data:view.postId)' var='post'>
+                      <article class='post' role='article'>
+                        <b:include name='snippetedPostContent'/>
+                      </article>
+                    </b:loop>
+                  </div>
+                </b:includable>
+              </b:widget>
+            </b:section>
+          </div>
+         
+        </div>
+	  </b:if>
+    <!-- Footer -->
+    <footer class='bg-neutral-800 text-white text-sm'>
+        <!-- Top Footer Content -->
+        <div class='max-w-6xl mx-auto grid md:grid-cols-2 lg:grid-cols-4 gap-4 pt-12'>
+            <!-- Logo & Description -->
+            <div class='flex flex-col p-8 gap-4'>
+                <img alt='Logo' class='w-32' src='https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEijaY8VYpU3qUgJ9-T19sJizrgGMOaznBsyWxsxb9hKbXPo485ui0Cjg-5UHk-y_6qUlLVOxfANz23YzveF1kQh_X9mLP3CIb1QWJsOD9obGT7HfDakovdne_4fEGyYcvufZEZBDFFmoAysbLal8xlK6X8f5xneHmt7D4zi9kckA2t0BcSoMpDvP4FKPLPZ/s300/lppm_uyp_dark-weblogo.png'/>
+                <p class='leading-snug'>
+            Committed to supporting innovative research and community service
+            that create a positive impact on social progress and sustainable
+            development at Universitas Yudharta Pasuruan.
+                </p>
+            </div>
+            <!-- Contact Info -->
+            <div class='md:col-span-2 bg-gray-50 flex flex-col md:order-last md:flex-row lg:order-none lg:rounded-3xl gap-6 text-black'>
+                <!-- Contact Details -->
+                <div class='flex flex-col gap-4 px-8 py-4'>
+                    <h4 class='text-lg font-bold uppercase tracking-wide'>
+              Contact Us
+                    </h4>
+
+                    <!-- Address -->
+                    <div class='flex items-start gap-3'>
+                        <svg class='w-5 h-5 flex-shrink-0 mt-1' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'>
+                            <path d='M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z'/>
+                            <circle cx='12' cy='10' r='3'/>
+                        </svg>
+                        <p>
+                Jl. Yudharta No.7, Kembangkuning, Sengonagun, Kec. Purwosari,<br/>
+                Pasuruan, Jawa Timur 67162
+                        </p>
+                    </div>
+
+                    <!-- Email -->
+                    <div class='flex items-center gap-3'>
+                        <svg class='w-5 h-5 flex-shrink-0' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'>
+                            <path d='M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z'/>
+                            <polyline points='22,6 12,13 2,6'/>
+                        </svg>
+                        <p>lppm@yudharta.ac.id</p>
+                    </div>
+
+                    <!-- Phone -->
+                    <div class='flex items-center gap-3'>
+                        <svg class='w-5 h-5 flex-shrink-0' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24' xmlns='http://www.w3.org/2000/svg'>
+                            <path d='M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67 A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91 a16 16 0 0 0 6 6l1.27-1.27 a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7 A2 2 0 0 1 22 16.92z'/>
+                        </svg>
+                        <p>+62 857-5503-8131</p>
+                    </div>
+                </div>
+
+                <!-- Google Maps -->
+                <iframe class='w-full h-auto lg:rounded-2xl border-0' loading='lazy' referrerpolicy='no-referrer-when-downgrade' src='https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.286804022271!2d112.72827841715166!3d-7.759376955420002!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd7d3e20a363849%3A0x40843536585f1531!2sUniversitas%20Yudharta%20Pasuruan!5e0!3m2!1sen!2sid!4v1750993510941!5m2!1sen!2sid'>
+                </iframe>
+            </div>
+            <!-- Follow Us -->
+            <div class='flex gap-4 items-center lg:flex-col lg:ml-8'>
+                <!-- Flag Counter -->
+                <div class='flex flex-col gap-4 rounded-xl p-2 bg-[#303030]'>
+                  <h4 class='text-lg font-bold uppercase tracking-wide text-center'>Visitors</h4>
+                    <a href='https://info.flagcounter.com/g9j7'><img alt='Free counters!' border='0' src='https://s05.flagcounter.com/count2/g9j7/bg_303030/txt_FFFFFF/border_303030/columns_2/maxflags_12/viewers_3/labels_1/pageviews_1/flags_0/percent_0/'/></a>
+                </div>
+
+                <div class='flex-col'>
+                    <h4 class='text-lg font-bold uppercase tracking-wide'>Follow Us</h4>
+                    <!-- social-icons -->
+                    <div class='flex gap-4 items-center justify-center mt-4 text-white'>
+                        <!-- Facebook -->
+                        <a aria-label='Facebook' class='hover:text-blue-500 transition-colors duration-300' href='#'>
+                            <svg class='w-6 h-6' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'>
+                                <path d='M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z'/>
+                            </svg>
+                        </a>
+                        <!-- Instagram -->
+                        <a aria-label='Instagram' class='hover:text-pink-500 transition-colors duration-300' href='#'>
+                            <svg class='w-6 h-6' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'>
+                                <rect height='20' rx='5' ry='5' width='20' x='2' y='2'/>
+                                <path d='M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z'/>
+                                <line x1='17.5' x2='17.5' y1='6.5' y2='6.5'/>
+                            </svg>
+                        </a>
+                        <!-- YouTube -->
+                        <a aria-label='YouTube' class='hover:text-red-500 transition-colors duration-300' href='#'>
+                            <svg class='w-6 h-6' fill='none' stroke='currentColor' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' viewBox='0 0 24 24'>
+                                <path d='M22.54 6.42a2.78 2.78 0 0 0-1.95-2C18.88 4 12 4 12 4s-6.88 0-8.59.42a2.78 2.78 0 0 0-1.95 2A29.94 29.94 0 0 0 1 12a29.94 29.94 0 0 0 .46 5.58 2.78 2.78 0 0 0 1.95 2C5.12 20 12 20 12 20s6.88 0 8.59-.42a2.78 2.78 0 0 0 1.95-2A29.94 29.94 0 0 0 23 12a29.94 29.94 0 0 0-.46-5.58z'/>
+                                <polygon points='9.75 15.02 15.5 12 9.75 8.98 9.75 15.02'/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Bottom Footer -->
+        <div class='border-t border-gray-700 mt-6'>
+            <div class='max-w-6xl mx-auto px-4 py-6 flex flex-col md:flex-row justify-between items-center gap-4 text-gray-400 text-xs'>
+                <p>&#169; 2025 LPPM Universitas Yudharta Pasuruan. All rights reserved.</p>
+                <div class='flex gap-4'>
+                    <a class='hover:text-white transition' href='#'>Privacy Policy</a>
+                    <a class='hover:text-white transition' href='#'>Terms &amp; Conditions</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+      
+<script>
+  // Search functionality
+  function openSearchModal() {
+    document.getElementById(&quot;searchModal&quot;).classList.remove(&quot;hidden&quot;);
+  }
+
+  function closeSearchModal() {
+    document.getElementById(&quot;searchModal&quot;).classList.add(&quot;hidden&quot;);
+  }
+
+  // Optional: Close modal on outside click
+  window.addEventListener(&quot;click&quot;, function (e) {
+    const modal = document.getElementById(&quot;searchModal&quot;);
+    const modalContent = modal.querySelector(&quot;div&quot;);
+    if (e.target === modal) {
+      closeSearchModal();
+    }
+  });
+
+  // Fix submenu issue
+  let submenuTimeout;
+
+  function isDesktop() {
+    return window.innerWidth &gt;= 768;
+  }
+
+  function showSubmenu(trigger) {
+    if (!isDesktop()) return;
+    clearTimeout(submenuTimeout);
+
+    document.querySelectorAll(&quot;.submenu&quot;).forEach((el) =&gt; {
+      el.classList.add(&quot;hidden&quot;);
+    });
+
+    const submenu = trigger.parentElement.querySelector(&quot;.submenu&quot;);
+    if (submenu) submenu.classList.remove(&quot;hidden&quot;);
+  }
+
+  function hideSubmenu(trigger) {
+    if (!isDesktop()) return;
+    submenuTimeout = setTimeout(() =&gt; {
+      const submenu = trigger.parentElement.querySelector(&quot;.submenu&quot;);
+      if (submenu) submenu.classList.add(&quot;hidden&quot;);
+    }, 200);
+  }
+
+  // Toggle Mobile menu
+  function toggleMenu(btn) {
+    const menu = document.getElementById(&quot;main-menu&quot;);
+    const iconPath = document.getElementById(&quot;menu-icon-path&quot;);
+    const isHidden = menu.classList.contains(&quot;hidden&quot;);
+    menu.classList.toggle(&quot;hidden&quot;);
+    iconPath.setAttribute(
+      &quot;d&quot;,
+      isHidden ? &quot;M6 18L18 6M6 6l12 12&quot; : &quot;M4 6h16M4 12h16M4 18h16&quot;
+    );
+  }
+
+  function toggleSubMenu(button) {
+    const submenu = button.parentElement.querySelector(&quot;.submenu&quot;);
+    if (window.innerWidth &lt; 768) submenu.classList.toggle(&quot;hidden&quot;);
+  }
+
+  // Slideshow
+  let current = 0;
+  const slides = document.querySelectorAll(&quot;#slider .slider-slide&quot;);
+  const dots = document.querySelectorAll(&quot;#slider span&quot;);
+
+  function showSlide(index) {
+    slides.forEach((slide, i) =&gt; {
+      slide.style.opacity = i === index ? &quot;1&quot; : &quot;0&quot;;
+    });
+    dots.forEach((dot, i) =&gt; {
+      dot.style.opacity = i === index ? &quot;1&quot; : &quot;0.5&quot;;
+    });
+    current = index;
+  }
+
+  function nextSlide() {
+    showSlide((current + 1) % slides.length);
+  }
+
+  function prevSlide() {
+    showSlide((current - 1 + slides.length) % slides.length);
+  }
+
+  function goToSlide(index) {
+    showSlide(index);
+  }
+
+  setInterval(nextSlide, 5000);
+  document.addEventListener(&quot;DOMContentLoaded&quot;, () =&gt; showSlide(0));
+</script>
+
+<!-- Display data post on homepage -->
+<script>
+  // Fetch all posts (with max-results = 100)
+  fetch(&#39;/feeds/posts/summary?alt=json&amp;max-results=100&#39;)
+    .then(response =&gt; response.json())
+    .then(data =&gt; {
+      console.log(data); // Log the entire fetched data to check its structure
+
+      const featuredPostContainer = document.querySelector(&quot;#featuredNews&quot;);
+      const latestPostsContainer = document.querySelector(&quot;#latestNews&quot;);
+      const eventContainer = document.querySelector(&quot;#eventList&quot;);
+
+      // Ensure posts data exists
+      if (!data.feed || !data.feed.entry || data.feed.entry.length === 0) {
+        console.log(&#39;No posts found.&#39;);
+        featuredPostContainer.innerHTML = &#39;No posts available.&#39;;
+        latestPostsContainer.innerHTML = &#39;No posts available.&#39;;
+        eventContainer.innerHTML = &#39;No events available.&#39;;
+        return;
+      }
+
+      // Find the featured post (assuming it&#39;s marked by the &#39;Featured&#39; category)
+      const featuredPost = data.feed.entry.find(post =&gt;
+        post.category &amp;&amp; post.category.some(category =&gt; category.term === &#39;Featured&#39;)
+      );
+
+      // If a featured post is found, display it
+      if (featuredPost) {
+        const title = featuredPost.title.$t;
+        const link = featuredPost.link.find(l =&gt; l.rel === &#39;alternate&#39;).href;
+        const summary = featuredPost.summary.$t || &#39;No summary available&#39;;
+        const thumbnail = featuredPost.media$thumbnail ? featuredPost.media$thumbnail.url.replace(&#39;s72&#39;, &#39;s400&#39;) : &#39;https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjF89Q_zVUMWdYcuGUIeGjFKqnoqpVylThhYNYOWAWixfzdlTwTiuiB2gLfgyPLhKb7EYuzXoR6is_R_KP13vStDwkF9Aa0jYdIvCWe-Jf2kYIGZrZs9hydTfkx7M_s1fjOQwUwMMsYRcq1wsGKsxA7F57NiZY8RVle69pbu_4qeiVX4BZWjuMLt96NUeO7/s16000/thumbnail-not-available.png&#39;;
+
+        const featuredPostHTML = `
+          <a class='flex flex-col gap-4 items-start hover:translate-x-2 text-black hover:text-blue-800 transition-all' href='${link}'>
+            <img alt='Featured News' class='w-full h-80 object-cover rounded-3xl' src='${thumbnail}'/>
+            <h3 class='text-lg font-bold line-clamp-2'>${title}</h3>
+            <p class='text-neutral-800 text-sm line-clamp-4'>${summary}</p>
+          </a>
+        `;
+
+        featuredPostContainer.innerHTML = featuredPostHTML;
+      } else {
+        featuredPostContainer.innerHTML = &#39;No featured post found.&#39;;
+      }
+
+      // Filter out the featured and event posts from the list of all posts for latest news
+      const latestPosts = data.feed.entry.filter(post =&gt;
+        !(post.category &amp;&amp; (post.category.some(category =&gt; category.term === &#39;Featured&#39;) || post.category.some(category =&gt; category.term === &#39;Event&#39;)))
+      );
+
+      console.log(&#39;Filtered latest posts:&#39;, latestPosts); // Log the filtered latest posts
+
+      // Display the 6 latest posts excluding the featured and event posts
+      const latestPostsToShow = latestPosts.slice(0, 6);
+
+      if (latestPostsToShow.length &gt; 0) {
+        let latestPostsHTML = &#39;&#39;;
+        latestPostsToShow.forEach(post =&gt; {
+          const title = post.title.$t;
+          const link = post.link.find(l =&gt; l.rel === &#39;alternate&#39;).href;
+          const summary = post.summary.$t || &#39;No summary available&#39;;
+          const thumbnail = post.media$thumbnail ? post.media$thumbnail.url : &#39;https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjF89Q_zVUMWdYcuGUIeGjFKqnoqpVylThhYNYOWAWixfzdlTwTiuiB2gLfgyPLhKb7EYuzXoR6is_R_KP13vStDwkF9Aa0jYdIvCWe-Jf2kYIGZrZs9hydTfkx7M_s1fjOQwUwMMsYRcq1wsGKsxA7F57NiZY8RVle69pbu_4qeiVX4BZWjuMLt96NUeO7/s16000/thumbnail-not-available.png&#39;;
+
+          latestPostsHTML += `
+            <a alt='${title}' class='flex items-center gap-4 mb-2 text-black hover:text-blue-800 hover:translate-x-2 transition-all cursor-pointer' href='${link}'>
+              <img class='w-16 h-16 rounded-xl object-cover' src='${thumbnail}'/>
+              <p class='text-sm font-semibold line-clamp-2'>
+                ${title}
+              </p>
+            </a>
+          `;
+        });
+
+        latestPostsContainer.innerHTML = latestPostsHTML;
+      } else {
+        latestPostsContainer.innerHTML = &#39;No latest posts found.&#39;;
+      }
+
+      // Filter posts by category &#39;event&#39;
+      const eventPosts = data.feed.entry.filter(post =&gt;
+        post.category &amp;&amp; post.category.some(category =&gt; category.term === &#39;Event&#39;)
+      );
+
+      console.log(&#39;Filtered event posts:&#39;, eventPosts); // Log the filtered event posts
+  
+  // Display 5 latest event
+const eventPostsToShow = eventPosts.slice(0, 5);
+  
+      // Display the filtered event posts
+      if (eventPostsToShow.length &gt; 0) {
+        let eventPostsHTML = &#39;&#39;;
+        eventPostsToShow.forEach(post =&gt; {
+          const title = post.title.$t;
+          const link = post.link.find(l =&gt; l.rel === &#39;alternate&#39;).href;
+
+          // Use the layout for displaying each event post
+          eventPostsHTML += `
+            <div class='bg-white rounded-2xl px-6 py-4 shadow-sm hover:translate-x-2 transition-all cursor-pointer'>
+              <a href='${link}'><h4 class='text-sm font-bold text-gray-900 hover:text-blue-800 leading-tight line-clamp-3'>
+                ${title}
+              </h4></a>
+            </div>
+          `;
+        });
+
+        eventContainer.innerHTML = eventPostsHTML;
+      } else {
+        eventContainer.innerHTML = &#39;No event posts found.&#39;;
+      }
+    })
+    .catch(error =&gt; {
+      console.error(&#39;Error fetching data:&#39;, error); // Log any errors
+    });
+</script>
+
+
+
+
+
+</body>
+</html>
